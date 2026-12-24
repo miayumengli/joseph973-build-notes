@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Double Reverse 4-Bar (DR4B): Build Notes from Joseph973</title>
+<link rel="stylesheet" href="../style.css">
+<style>
+  /* Long source tags (several photos) wrap instead of running off narrow screens. */
+  td .src, .src.est { white-space: normal; }
+</style>
+</head>
+<body>
+<header class="site"><nav>
+  <a href="../index.html">Home</a>
+  <a href="../claw/index.html">Ratcheting claw</a>
+  <a href="../cascade/index.html">Cascade elevator</a>
+  <a href="../intake/index.html">Intake</a>
+  <a href="index.html" aria-current="page">DR4B</a>
+</nav></header>
+<main>
+  <h1>Double Reverse 4-Bar (DR4B)</h1>
+  <p class="subtitle">Build notes for Joseph973's gear-linked DR4B lift for VEX Override.</p>
+
+  <div class="credit">
+    <p>Video: <a href="https://www.youtube.com/watch?v=yeSnvilI__k">"How to Build a Double Reverse 4-bar | VEX Override"</a> by Joseph973, 5:23 long, posted 2026-07-07.</p>
+    <p>Photos: <a href="https://drive.google.com/drive/folders/1l6c4T8YGv50XYTIeEoVnxdURTY1mR3nn">his public Drive folder</a> (34 photos and 7 short clips). The folder covers his whole early-season robot, not only the lift. About 20 photos show the DR4B. The clips are only in the Drive folder.</p>
+    <p><strong>Design, video and photos by Joseph973.</strong></p>
+    <p>Source tags: <span class="src">(video m:ss)</span> means he says it at that time, and the tag links to that point in the video. <span class="src">(photo NAME)</span> means you can see it in that photo. All photo names start with PXL_20260608_, so the tag drops that part. <span class="src est">estimated from photo</span> means we measured it off a photo by counting holes or comparing to a known part. Treat these as starting points and check them.</p>
+    <p>The video gives almost no numbers. Most sizes here are estimates. The open questions at the end list what to check.</p>
+  </div>
+
+  <nav class="toc" aria-label="Contents">
+    <strong>Contents</strong>
+    <ol>
+      <li><a href="#how">How it works</a></li>
+      <li><a href="#parts">Parts list</a></li>
+      <li><a href="#steps">Build steps</a></li>
+      <li><a href="#tuning">Tuning and failure tips</a></li>
+      <li><a href="#photos">Photos used</a></li>
+      <li><a href="#questions">Open questions</a></li>
+    </ol>
+  </nav>
+
+  <h2 id="how">1. How it works</h2>
+  <p>A DR4B is two 4-bars stacked on top of each other <span class="src">(<a href="https://www.youtube.com/watch?v=yeSnvilI__k&amp;t=25s">video 0:25</a>)</span>.</p>
+  <ul>
+    <li>A single 4-bar keeps the end piece vertical, but the end swings forward and back as it rises <span class="src">(<a href="https://www.youtube.com/watch?v=yeSnvilI__k&amp;t=34s">video 0:34 to 0:53</a>)</span>.</li>
+    <li>The second 4-bar is mounted backwards on top of the first one. Its swing cancels the first one's swing. The top moves straight up and down <span class="src">(<a href="https://www.youtube.com/watch?v=yeSnvilI__k&amp;t=56s">video 0:56 to 1:07</a>)</span>.</li>
+    <li>He says it's good for stacking because the lift goes straight up <span class="src">(<a href="https://www.youtube.com/watch?v=yeSnvilI__k&amp;t=69s">video 1:09</a>)</span>.</li>
+    <li>His downsides: it uses a lot of parts, it's big and heavy, and it's hard to build <span class="src">(<a href="https://www.youtube.com/watch?v=yeSnvilI__k&amp;t=9s">video 0:09 to 0:14</a>)</span>.</li>
+  </ul>
+  <p>The three parts of the lift, used in the steps below:</p>
+  <ul>
+    <li><strong>Tower:</strong> vertical channels fixed to the chassis. The lower 4-bar pivots on them.</li>
+    <li><strong>Middle stage:</strong> a vertical piece on each side that joins the lower 4-bar to the upper 4-bar. It stays vertical.</li>
+    <li><strong>Carriage:</strong> the vertical piece at the top of the upper 4-bar. The claw mounts here.</li>
+  </ul>
+
+  <h3>How the middle stage is driven: gears</h3>
+  <p>His middle stage is linked by <strong>two meshed gears on each side</strong>, not by chain or a standoff link <span class="src">(<a href="https://www.youtube.com/watch?v=yeSnvilI__k&amp;t=296s">video 4:56</a>, <a href="photos/thumbs/PXL_20260608_075820632.jpg">photo 075820632</a>, <a href="photos/thumbs/PXL_20260608_075640243.jpg">photo 075640243</a>)</span>.</p>
+  <ul>
+    <li>The lower gear is fixed to the top bar of the lower 4-bar. The upper gear is fixed to the bottom bar of the upper 4-bar. He only says "gear on the top one, gear on the bottom one" <span class="src">(<a href="https://www.youtube.com/watch?v=yeSnvilI__k&amp;t=296s">video 4:56</a>)</span>. The video doesn't say which bar each gear locks to. In the close-up, each gear is screwed to a C-channel that runs off toward the front <span class="src">(<a href="photos/thumbs/PXL_20260608_075640243.jpg">photo 075640243</a>)</span>. The exact bars are our reading of the photos <span class="src est">estimated from photo: <a href="photos/thumbs/PXL_20260608_075640243.jpg">photo 075640243</a>, <a href="photos/thumbs/PXL_20260608_075820632.jpg">photo 075820632</a></span>.</li>
+    <li>Two meshed gears turn in opposite directions. That makes the upper 4-bar fold the opposite way from the lower one, which is the "reverse" part.</li>
+    <li><strong>The motor rides on the middle stage.</strong> On each side a motor sits at the top of the middle stage. A small pinion on the motor drives the upper large gear <span class="src">(<a href="photos/thumbs/PXL_20260608_075640243.jpg">photo 075640243</a>, <a href="photos/thumbs/PXL_20260608_075820632.jpg">photo 075820632</a>, <a href="photos/thumbs/PXL_20260608_075734353.jpg">photo 075734353</a>)</span>.</li>
+    <li>Turning that gear opens both stages at once. So the one drive point at the middle runs the whole lift.</li>
+  </ul>
+  <p>Why he put the motors there <span class="src">(<a href="https://www.youtube.com/watch?v=yeSnvilI__k&amp;t=114s">video 1:54 to 2:53</a>)</span>:</p>
+  <ul>
+    <li>You can also put the motors lower down, either inside or outside the arm. He points to the spots but doesn't name them <span class="src">(<a href="https://www.youtube.com/watch?v=yeSnvilI__k&amp;t=118s">video 1:58 to 2:03</a>)</span>. Lower down probably means on the tower.</li>
+    <li>He didn't, because every gear between the motor and the arm adds slop. A little slop at the bottom turns into a lot at the top of a tall arm <span class="src">(<a href="https://www.youtube.com/watch?v=yeSnvilI__k&amp;t=125s">video 2:05 to 2:37</a>)</span>.</li>
+    <li>Downside: the lift has to carry the motors the whole time <span class="src">(<a href="https://www.youtube.com/watch?v=yeSnvilI__k&amp;t=159s">video 2:39</a>)</span>.</li>
+    <li>Upside: tighter control from the motors, so he needs <strong>no rotation sensor</strong> on the arm <span class="src">(<a href="https://www.youtube.com/watch?v=yeSnvilI__k&amp;t=162s">video 2:42 to 2:48</a>)</span>.</li>
+  </ul>
+  <div class="figs">
+<figure><a href="photos/thumbs/crops/middle_stage_gear_drive.jpg"><img src="photos/thumbs/crops/middle_stage_gear_drive.jpg" loading="lazy" alt="Middle stage close up: motor, pinion and two meshed large gears"></a><figcaption>Middle stage close up: motor, pinion and two meshed large gears</figcaption></figure>
+<figure><a href="photos/thumbs/crops/rear_view_both_drives.jpg"><img src="photos/thumbs/crops/rear_view_both_drives.jpg" loading="lazy" alt="Back view of both drive sides and the X bracing"></a><figcaption>Back view of both drive sides and the X bracing</figcaption></figure>
+</div>
+
+  <h2 id="parts">2. Parts list</h2>
+  <p>Counts are for the lift only. The claw and wrist on the carriage are not included.</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th>Part</th><th>Size</th><th>Count</th><th>Source</th></tr></thead>
+    <tbody>
+      <tr><td>V5 Smart Motor (11 W)</td><td>200 rpm (18:1) cartridge</td><td>2, one per side</td><td><span class="src">(<a href="https://www.youtube.com/watch?v=yeSnvilI__k&amp;t=173s">video 2:53</a>, <a href="photos/thumbs/PXL_20260608_075820632.jpg">photo 075820632</a>)</span></td></tr>
+      <tr><td>Pinion gear, on motor</td><td>looks like 12T, with metal insert</td><td>2</td><td><span class="src est">estimated from photo: <a href="photos/thumbs/PXL_20260608_075640243.jpg">photo 075640243</a></span></td></tr>
+      <tr><td>Large gear</td><td>looks like 84T</td><td>4, two per side</td><td><span class="src est">estimated from photo: <a href="photos/thumbs/PXL_20260608_075640243.jpg">photo 075640243</a>, <a href="photos/thumbs/PXL_20260608_075820632.jpg">photo 075820632</a></span></td></tr>
+      <tr><td>Lift bars (lower and upper 4-bars)</td><td>C-channel, 2 holes wide, about 20 holes between pivots</td><td>8, four per stage (two per side)</td><td><span class="src est">estimated from photo: <a href="photos/thumbs/PXL_20260608_075647396.jpg">photo 075647396</a></span></td></tr>
+      <tr><td>Tower verticals</td><td>C-channel</td><td>2 or more</td><td><span class="src est">estimated from photo: <a href="photos/thumbs/PXL_20260608_075816984.jpg">photo 075816984</a></span></td></tr>
+      <tr><td>Middle stage verticals</td><td>C-channel or angle</td><td>2</td><td><span class="src est">estimated from photo: <a href="photos/thumbs/PXL_20260608_075640243.jpg">photo 075640243</a></span></td></tr>
+      <tr><td>Cross-bracing between the two middle stages</td><td>angle bars in an X, plus a cross shaft</td><td>1 set</td><td><span class="src">(<a href="photos/thumbs/PXL_20260608_075820632.jpg">photo 075820632</a>)</span></td></tr>
+      <tr><td>Rubber bands</td><td>size not shown</td><td>equal count each side, each band no longer than 7.5 in and no wider than 0.25 in</td><td><span class="src">(<a href="https://www.youtube.com/watch?v=yeSnvilI__k&amp;t=100s">video 1:40</a>, <a href="photos/thumbs/PXL_20260608_075801426.jpg">photo 075801426</a>, Override manual v2.1 &lt;R19&gt; f)</span></td></tr>
+      <tr><td>Screws with spacers, as band posts</td><td>not shown</td><td>3 per side on the lower stage (only one side is clear in the photos)</td><td><span class="src est">estimated from photo: <a href="photos/thumbs/PXL_20260608_075647396.jpg">photo 075647396</a>, <a href="photos/thumbs/PXL_20260608_075801426.jpg">photo 075801426</a></span></td></tr>
+      <tr><td>Zip ties</td><td>small</td><td>many</td><td><span class="src">(<a href="https://www.youtube.com/watch?v=yeSnvilI__k&amp;t=95s">video 1:35</a>, <a href="photos/thumbs/PXL_20260608_075801426.jpg">photo 075801426</a>)</span></td></tr>
+      <tr><td>Shafts, bearings, collars, screws, nylock nuts</td><td>not shown</td><td>as needed</td><td>—</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h3>Key numbers</h3>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th>Item</th><th>Value</th><th>Source</th></tr></thead>
+    <tbody>
+      <tr><td>Gear ratio, pinion to large gear</td><td>7:1 (12T driving 84T)</td><td><span class="src est">estimated from photo: <a href="photos/thumbs/PXL_20260608_075640243.jpg">photo 075640243</a></span></td></tr>
+      <tr><td>Speed at the middle gear</td><td>about 29 rpm (200 rpm ÷ 7)</td><td>worked out from the two rows above</td></tr>
+      <tr><td>Bar length, pivot to pivot</td><td>about 20 holes (about 10 in)</td><td><span class="src est">estimated from photo: <a href="photos/thumbs/PXL_20260608_075647396.jpg">photo 075647396</a></span></td></tr>
+      <tr><td>Pivot spacing on tower, middle stage and carriage</td><td>about 3.5 to 4 holes</td><td><span class="src est">estimated from photo: <a href="photos/thumbs/PXL_20260608_075647396.jpg">photo 075647396</a></span></td></tr>
+      <tr><td>Large gear axle to axle (if 84T)</td><td>7 holes (3.5 in)</td><td>VEX gear size</td></tr>
+      <tr><td>Motor shaft to upper gear axle (if 12T on 84T)</td><td>4 holes (2 in)</td><td>VEX gear size, photo looks about right</td></tr>
+      <tr><td>Rubber band limit</td><td>7.5 in long, 0.25 in wide</td><td><span class="src">(Override manual v2.1 &lt;R19&gt; f)</span></td></tr>
+      <tr><td>Robot height limit</td><td>50 in at any point in the match</td><td><span class="src">(Override manual v2.1 &lt;SG3&gt;)</span></td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>The 7:1 ratio only holds if the tooth counts are right.</p>
+  <div class="note">
+    <p><strong>How we checked the tooth counts.</strong> We couldn't count the teeth. Instead we measured the gears against the 0.5 in hole pitch on the bar next to them in photo 075640243. The large gear came out about 3.4 in across and the pinion about 0.56 in. An 84T gear is 3.5 in and a 12T is 0.5 in (pitch diameter). A 72T gear would be 3.0 in. So 84T and 12T fit best <span class="src est">estimated from photo</span>.</p>
+  </div>
+
+  <h2 id="steps">3. Build steps</h2>
+
+  <div class="step" id="step-1">
+    <h3>Step 1. Build the towers</h3>
+    <p>Mount two vertical towers on the chassis, one per side, behind the intake <span class="src est">estimated from photo: <a href="photos/thumbs/PXL_20260608_075816984.jpg">photo 075816984</a>, <a href="photos/thumbs/PXL_20260608_075820632.jpg">photo 075820632</a></span>.</p>
+    <ul>
+      <li>The lower 4-bar's two pivots go on each tower, one above the other.</li>
+      <li>Vertical spacing between the two lower pivots: about 3.5 to 4 holes <span class="src est">estimated from photo: <a href="photos/thumbs/PXL_20260608_075647396.jpg">photo 075647396</a></span>. The middle stage needs the same spacing for its lower pivots, or the 4-bar won't be a true parallelogram.</li>
+      <li>Brace the two towers to each other.</li>
+    </ul>
+    <div class="figs">
+<figure><a href="photos/thumbs/PXL_20260608_075816984.jpg"><img src="photos/thumbs/PXL_20260608_075816984.jpg" loading="lazy" alt="Side view, lift low: tower and gears"></a><figcaption>Side view, lift low: tower and gears (075816984)</figcaption></figure>
+<figure><a href="photos/thumbs/PXL_20260608_075820632.jpg"><img src="photos/thumbs/PXL_20260608_075820632.jpg" loading="lazy" alt="Back view: both towers and drives"></a><figcaption>Back view: both towers and drives (075820632)</figcaption></figure>
+</div>
+  </div>
+
+  <div class="step" id="step-2">
+    <h3>Step 2. Build the lower 4-bar</h3>
+    <p>Each side has two parallel bars from the tower to the middle stage.</p>
+    <ul>
+      <li>Pivot to pivot is about 20 holes (about 10 in) <span class="src est">estimated from photo: <a href="photos/thumbs/PXL_20260608_075647396.jpg">photo 075647396</a></span>. The bars run a few holes past the middle-stage pivots.</li>
+      <li>Both bars on a side must have the <strong>same pivot spacing</strong>. If they don't, the middle stage tilts as it rises.</li>
+      <li>Use screw joints or shafts with bearings at every pivot. Keep the joints tight, because slop at the bottom grows at the top <span class="src">(<a href="https://www.youtube.com/watch?v=yeSnvilI__k&amp;t=142s">video 2:22</a>)</span>.</li>
+    </ul>
+    <div class="figs">
+<figure><a href="photos/thumbs/PXL_20260608_075647396.jpg"><img src="photos/thumbs/PXL_20260608_075647396.jpg" loading="lazy" alt="Side view, arm about level"></a><figcaption>Side view, arm about level (075647396)</figcaption></figure>
+<figure><a href="photos/thumbs/PXL_20260608_075657228.jpg"><img src="photos/thumbs/PXL_20260608_075657228.jpg" loading="lazy" alt="Looking up at the upper stage and wire runs"></a><figcaption>Looking up at the upper stage and wire runs (075657228)</figcaption></figure>
+<figure><a href="photos/thumbs/PXL_20260608_075801426.jpg"><img src="photos/thumbs/PXL_20260608_075801426.jpg" loading="lazy" alt="Lift low, band triangle and zip ties"></a><figcaption>Lift low, band triangle and zip ties (075801426)</figcaption></figure>
+<figure><a href="photos/thumbs/crops/lower_stage_bars_and_bands.jpg"><img src="photos/thumbs/crops/lower_stage_bars_and_bands.jpg" loading="lazy" alt="Lower stage bars and band posts, arm level"></a><figcaption>Lower stage bars and band posts, arm level</figcaption></figure>
+</div>
+  </div>
+
+  <div class="step" id="step-3">
+    <h3>Step 3. Build the middle stages and gears</h3>
+    <p>On each side, one vertical piece carries two large gears, one above the other, meshed together <span class="src">(<a href="photos/thumbs/PXL_20260608_075640243.jpg">photo 075640243</a>, <a href="photos/thumbs/PXL_20260608_075820632.jpg">photo 075820632</a>)</span>.</p>
+    <ul>
+      <li>Lock the <strong>lower gear</strong> to the top bar of the lower 4-bar. It turns with that bar.</li>
+      <li>Lock the <strong>upper gear</strong> to the bottom bar of the upper 4-bar.</li>
+      <li>If the gears are 84T, their axles sit <strong>7 holes (3.5 in) apart</strong>, because an 84T gear has a 3.5 in pitch diameter. This comes from the VEX gear size, not the video. Check the mesh before you drill or cut anything.</li>
+      <li>The gear is screwed to its bar so the two turn together <span class="src">(<a href="photos/thumbs/PXL_20260608_075640243.jpg">photo 075640243</a>)</span>.</li>
+    </ul>
+    <div class="warn">
+      <p>Use <strong>two</strong> gears. One gear alone won't reverse the upper stage. To make the lift taller you can stretch the middle stage and use four gears in a row. Never add just one, or the upper stage spins the wrong way <span class="src">(<a href="https://www.youtube.com/watch?v=yeSnvilI__k&amp;t=301s">video 5:01 to 5:14</a>)</span>.</p>
+    </div>
+    <div class="figs">
+<figure><a href="photos/thumbs/PXL_20260608_075640243.jpg"><img src="photos/thumbs/PXL_20260608_075640243.jpg" loading="lazy" alt="One middle stage: motor, pinion, two large gears"></a><figcaption>One middle stage: motor, pinion, two large gears (075640243)</figcaption></figure>
+<figure><a href="photos/thumbs/PXL_20260608_075643158.jpg"><img src="photos/thumbs/PXL_20260608_075643158.jpg" loading="lazy" alt="Both middle stages, lift partly raised"></a><figcaption>Both middle stages, lift partly raised (075643158)</figcaption></figure>
+<figure><a href="photos/thumbs/PXL_20260608_075820632.jpg"><img src="photos/thumbs/PXL_20260608_075820632.jpg" loading="lazy" alt="Back view, both gear stacks"></a><figcaption>Back view, both gear stacks (075820632)</figcaption></figure>
+<figure><a href="photos/thumbs/PXL_20260608_075848274.jpg"><img src="photos/thumbs/PXL_20260608_075848274.jpg" loading="lazy" alt="Low angle from the front, lift folded down"></a><figcaption>Low angle from the front, lift folded down (075848274)</figcaption></figure>
+</div>
+  </div>
+
+  <div class="step" id="step-4">
+    <h3>Step 4. Mount the motors on the middle stage</h3>
+    <ul>
+      <li>One motor per side, at the top of the middle stage <span class="src">(<a href="photos/thumbs/PXL_20260608_075640243.jpg">photo 075640243</a>, <a href="photos/thumbs/PXL_20260608_075820632.jpg">photo 075820632</a>)</span>.</li>
+      <li>A pinion on each motor shaft meshes with the upper large gear <span class="src">(<a href="photos/thumbs/PXL_20260608_075640243.jpg">photo 075640243</a>)</span>.</li>
+      <li>If it's 12T on 84T, the motor shaft sits <strong>4 holes (2 in)</strong> from the upper gear's axle. VEX gears have 24 teeth per inch of pitch diameter, so the center distance is (12 + 84) / 48 = 2 in. This comes from the VEX gear size. The photo looks about right <span class="src est">estimated from photo: <a href="photos/thumbs/PXL_20260608_075640243.jpg">photo 075640243</a></span>.</li>
+      <li>The two motors are mirror images of each other. To turn the lift the same way, one of them will likely need to be reversed in code <span class="src est">estimated from photo: <a href="photos/thumbs/PXL_20260608_075820632.jpg">photo 075820632</a></span>.</li>
+      <li>Cartridge: 200 rpm. He tried 100 rpm and it was too slow. 200 rpm worked because his banding is good <span class="src">(<a href="https://www.youtube.com/watch?v=yeSnvilI__k&amp;t=173s">video 2:53 to 3:08</a>)</span>.</li>
+    </ul>
+    <div class="figs">
+<figure><a href="photos/thumbs/PXL_20260608_075640243.jpg"><img src="photos/thumbs/PXL_20260608_075640243.jpg" loading="lazy" alt="Motor and pinion on the middle stage"></a><figcaption>Motor and pinion on the middle stage (075640243)</figcaption></figure>
+<figure><a href="photos/thumbs/PXL_20260608_075820632.jpg"><img src="photos/thumbs/PXL_20260608_075820632.jpg" loading="lazy" alt="Both motors, back view"></a><figcaption>Both motors, back view (075820632)</figcaption></figure>
+<figure><a href="photos/thumbs/PXL_20260608_075903114.jpg"><img src="photos/thumbs/PXL_20260608_075903114.jpg" loading="lazy" alt="Front view, lift folded down"></a><figcaption>Front view, lift folded down (075903114)</figcaption></figure>
+</div>
+  </div>
+
+  <div class="step" id="step-5">
+    <h3>Step 5. Brace the two middle stages together</h3>
+    <ul>
+      <li>He uses an X of angle bars plus a cross shaft between the left and right middle stages <span class="src">(<a href="photos/thumbs/PXL_20260608_075820632.jpg">photo 075820632</a>)</span>.</li>
+      <li>This keeps the two sides moving together and stops the lift from twisting.</li>
+    </ul>
+    <div class="figs">
+<figure><a href="photos/thumbs/PXL_20260608_075820632.jpg"><img src="photos/thumbs/PXL_20260608_075820632.jpg" loading="lazy" alt="X bracing between the middle stages"></a><figcaption>X bracing between the middle stages (075820632)</figcaption></figure>
+</div>
+  </div>
+
+  <div class="step" id="step-6">
+    <h3>Step 6. Build the upper 4-bar and carriage</h3>
+    <ul>
+      <li>Two parallel bars per side, from the middle stage up to the carriage. It is the lower stage mirrored <span class="src">(<a href="https://www.youtube.com/watch?v=yeSnvilI__k&amp;t=61s">video 1:01</a>)</span>.</li>
+      <li>Make the upper bars the <strong>same pivot length</strong> as the lower bars. The photos look like they match <span class="src est">estimated from photo: <a href="photos/thumbs/PXL_20260608_075647396.jpg">photo 075647396</a></span>. If they differ, the top drifts forward or back as it rises.</li>
+      <li>Use the same pivot spacing on the carriage as on the middle stage.</li>
+      <li>The carriage holds the rotating claw <span class="src">(<a href="https://www.youtube.com/watch?v=yeSnvilI__k&amp;t=195s">video 3:15</a>)</span>. That part is in the claw notes, not here.</li>
+    </ul>
+    <div class="figs">
+<figure><a href="photos/thumbs/PXL_20260608_075647396.jpg"><img src="photos/thumbs/PXL_20260608_075647396.jpg" loading="lazy" alt="Side view, arm about level"></a><figcaption>Side view, arm about level (075647396)</figcaption></figure>
+<figure><a href="photos/thumbs/PXL_20260608_075734353.jpg"><img src="photos/thumbs/PXL_20260608_075734353.jpg" loading="lazy" alt="Side view, lift fully raised"></a><figcaption>Side view, lift fully raised (075734353)</figcaption></figure>
+<figure><a href="photos/thumbs/PXL_20260608_075736012.jpg"><img src="photos/thumbs/PXL_20260608_075736012.jpg" loading="lazy" alt="Three-quarter view, fully raised"></a><figcaption>Three-quarter view, fully raised (075736012)</figcaption></figure>
+<figure><a href="photos/thumbs/PXL_20260608_075838395.jpg"><img src="photos/thumbs/PXL_20260608_075838395.jpg" loading="lazy" alt="Lift partly raised, claw holding a game piece"></a><figcaption>Lift partly raised, claw holding a game piece (075838395)</figcaption></figure>
+</div>
+  </div>
+
+  <div class="step" id="step-7">
+    <h3>Step 7. Add the rubber bands</h3>
+    <ul>
+      <li>The bands hold the lift wherever you leave it <span class="src">(<a href="https://www.youtube.com/watch?v=yeSnvilI__k&amp;t=82s">video 1:22 to 1:27</a>)</span>.</li>
+      <li>He runs them in a <strong>triangle</strong> around three posts on the lower stage of each side <span class="src">(<a href="https://www.youtube.com/watch?v=yeSnvilI__k&amp;t=88s">video 1:28</a>, <a href="photos/thumbs/PXL_20260608_075801426.jpg">photo 075801426</a>)</span>. Two posts are on the top bar of the lower 4-bar and one is on the bottom bar <span class="src est">estimated from photo: <a href="photos/thumbs/PXL_20260608_075647396.jpg">photo 075647396</a></span>. Measured from the tower pivot, the top-bar posts are about 4 to 5 holes and 12 to 13 holes out, and the bottom-bar post is about 11 to 12 holes out <span class="src est">estimated from photo: <a href="photos/thumbs/PXL_20260608_075647396.jpg">photo 075647396</a></span>.</li>
+      <li>A straight line between two posts also works <span class="src">(<a href="https://www.youtube.com/watch?v=yeSnvilI__k&amp;t=89s">video 1:29</a>)</span>.</li>
+      <li>His bands kept slipping off the screw ends, so he <strong>zip-tied them to the metal</strong> <span class="src">(<a href="https://www.youtube.com/watch?v=yeSnvilI__k&amp;t=93s">video 1:33 to 1:38</a>)</span>.</li>
+      <li>Use the same bands on each side <span class="src">(<a href="https://www.youtube.com/watch?v=yeSnvilI__k&amp;t=100s">video 1:40</a>)</span>.</li>
+      <li>Add bands until the lift just balances against gravity <span class="src">(<a href="https://www.youtube.com/watch?v=yeSnvilI__k&amp;t=104s">video 1:44 to 1:47</a>)</span>.</li>
+      <li>You can also split them, half on the lower stage and half on the upper stage <span class="src">(<a href="https://www.youtube.com/watch?v=yeSnvilI__k&amp;t=108s">video 1:48 to 1:51</a>)</span>.</li>
+    </ul>
+    <div class="note">
+      <p>Override allows rubber bands no longer than 7.5 in and no wider than 0.25 in <span class="src">(Override manual v2.1, &lt;R19&gt; f)</span>.</p>
+    </div>
+    <p>Clip 075402715 in <a href="https://drive.google.com/drive/folders/1l6c4T8YGv50XYTIeEoVnxdURTY1mR3nn">the Drive folder</a> shows the triangle as the lift moves.</p>
+    <div class="figs">
+<figure><a href="photos/thumbs/PXL_20260608_075801426.jpg"><img src="photos/thumbs/PXL_20260608_075801426.jpg" loading="lazy" alt="Band triangle and zip ties, close"></a><figcaption>Band triangle and zip ties, close (075801426)</figcaption></figure>
+<figure><a href="photos/thumbs/PXL_20260608_075759985.jpg"><img src="photos/thumbs/PXL_20260608_075759985.jpg" loading="lazy" alt="Lift low, band triangle"></a><figcaption>Lift low, band triangle (075759985)</figcaption></figure>
+<figure><a href="photos/thumbs/PXL_20260608_075753269.jpg"><img src="photos/thumbs/PXL_20260608_075753269.jpg" loading="lazy" alt="Lift low, band triangle and wire runs"></a><figcaption>Lift low, band triangle and wire runs (075753269)</figcaption></figure>
+<figure><a href="photos/thumbs/crops/band_triangle_raised.jpg"><img src="photos/thumbs/crops/band_triangle_raised.jpg" loading="lazy" alt="Band triangle on the lower stage, lift raised"></a><figcaption>Band triangle on the lower stage, lift raised</figcaption></figure>
+</div>
+  </div>
+
+  <div class="step" id="step-8">
+    <h3>Step 8. Add a hard stop at the bottom</h3>
+    <ul>
+      <li>The lift must hit a solid stop when it's all the way down <span class="src">(<a href="https://www.youtube.com/watch?v=yeSnvilI__k&amp;t=212s">video 3:32 to 3:35</a>)</span>.</li>
+      <li>The code uses this stop to zero the lift (see <a href="#step-10">Step 10</a>).</li>
+      <li>Where his stop sits isn't clear in the photos. See <a href="#questions">Open questions</a>.</li>
+    </ul>
+  </div>
+
+  <div class="step" id="step-9">
+    <h3>Step 9. Run the wires</h3>
+    <ul>
+      <li>Leave a small slack loop at <strong>every pivot</strong> <span class="src">(<a href="https://www.youtube.com/watch?v=yeSnvilI__k&amp;t=241s">video 4:01 to 4:09</a>)</span>.</li>
+      <li>Too much slack snags on other robots. Too little pulls tight and can cut holes in your tubing <span class="src">(<a href="https://www.youtube.com/watch?v=yeSnvilI__k&amp;t=251s">video 4:11 to 4:18</a>)</span>.</li>
+      <li>If needed, rubber band the extra wire to the frame so it stretches out when the lift rises and stays tucked when the lift is down <span class="src">(<a href="https://www.youtube.com/watch?v=yeSnvilI__k&amp;t=260s">video 4:20 to 4:30</a>)</span>.</li>
+      <li>He zip-ties the wire bundle along the bars <span class="src">(<a href="photos/thumbs/PXL_20260608_075801426.jpg">photo 075801426</a>, <a href="photos/thumbs/PXL_20260608_075753269.jpg">photo 075753269</a>)</span>.</li>
+    </ul>
+    <div class="figs">
+<figure><a href="photos/thumbs/PXL_20260608_075801426.jpg"><img src="photos/thumbs/PXL_20260608_075801426.jpg" loading="lazy" alt="Wire bundle zip-tied along the bars"></a><figcaption>Wire bundle zip-tied along the bars (075801426)</figcaption></figure>
+<figure><a href="photos/thumbs/PXL_20260608_075753269.jpg"><img src="photos/thumbs/PXL_20260608_075753269.jpg" loading="lazy" alt="Wire runs, lift low"></a><figcaption>Wire runs, lift low (075753269)</figcaption></figure>
+<figure><a href="photos/thumbs/PXL_20260608_075657228.jpg"><img src="photos/thumbs/PXL_20260608_075657228.jpg" loading="lazy" alt="Wire runs on the upper stage"></a><figcaption>Wire runs on the upper stage (075657228)</figcaption></figure>
+</div>
+  </div>
+
+  <div class="step" id="step-10">
+    <h3>Step 10. Program the zeroing routine</h3>
+    <ul>
+      <li>When the program starts, drive the lift down until it hits the hard stop. Then set that position to zero <span class="src">(<a href="https://www.youtube.com/watch?v=yeSnvilI__k&amp;t=209s">video 3:29 to 3:37</a>)</span>.</li>
+      <li>After that, the motor encoders know where the lift is. No extra rotation sensor is needed <span class="src">(<a href="https://www.youtube.com/watch?v=yeSnvilI__k&amp;t=164s">video 2:44</a>)</span>.</li>
+    </ul>
+    <p>He doesn't show his code.</p>
+  </div>
+
+  <h2 id="tuning">4. Tuning and failure tips</h2>
+  <h3>From the video</h3>
+  <div class="warn">
+    <ul>
+      <li><strong>Lift drifts down or creeps up:</strong> the banding is off. Add or remove bands until it holds still anywhere <span class="src">(<a href="https://www.youtube.com/watch?v=yeSnvilI__k&amp;t=82s">video 1:22, 1:44</a>)</span>.</li>
+      <li><strong>Lift is slow or the motors work hard:</strong> bad banding makes you need more power than you should <span class="src">(<a href="https://www.youtube.com/watch?v=yeSnvilI__k&amp;t=184s">video 3:04 to 3:10</a>)</span>. Fix the bands before you change the cartridge.</li>
+      <li><strong>Top wobbles:</strong> slop. Cut down the gears between the motor and the arm, and tighten the pivots <span class="src">(<a href="https://www.youtube.com/watch?v=yeSnvilI__k&amp;t=129s">video 2:09 to 2:37</a>)</span>.</li>
+      <li><strong>Bands fall off:</strong> zip-tie them to the metal <span class="src">(<a href="https://www.youtube.com/watch?v=yeSnvilI__k&amp;t=93s">video 1:33</a>)</span>.</li>
+      <li><strong>Wires pulled or cut:</strong> add slack at each pivot <span class="src">(<a href="https://www.youtube.com/watch?v=yeSnvilI__k&amp;t=241s">video 4:01</a>)</span>.</li>
+      <li><strong>Lift position wrong after power-up:</strong> you need the hard stop and the zeroing routine <span class="src">(<a href="https://www.youtube.com/watch?v=yeSnvilI__k&amp;t=205s">video 3:25 to 3:51</a>)</span>.</li>
+      <li><strong>Upper stage folds the wrong way after adding gears:</strong> you added an odd number of gears. Always add them in pairs <span class="src">(<a href="https://www.youtube.com/watch?v=yeSnvilI__k&amp;t=305s">video 5:05</a>)</span>.</li>
+    </ul>
+  </div>
+  <h3>Our own notes (not from the video)</h3>
+  <div class="note">
+    <ul>
+      <li>If the middle stage tilts as it rises, one 4-bar is not a parallelogram. Check that the pivot spacing matches on the tower, middle stage and carriage.</li>
+      <li>If the top swings forward or back, the upper and lower bars are not the same length.</li>
+      <li>The left and right sides must match. Uneven bands or bar lengths will twist the lift.</li>
+      <li>Check the full height against the Override height limit. Override manual v2.1, &lt;SG3&gt;: no part of the robot may be taller than 50 in at any point in the match. Make sure v2.1 is still the newest version. His lift at full height may be taller than that <span class="src">(<a href="photos/thumbs/PXL_20260608_075734353.jpg">photo 075734353</a>)</span>. We can't measure it from the photos.</li>
+    </ul>
+  </div>
+
+  <h2 id="photos">5. Photos used</h2>
+  <p>DR4B photos only. Click a photo for a larger copy. The full-size photos and the clips are in <a href="https://drive.google.com/drive/folders/1l6c4T8YGv50XYTIeEoVnxdURTY1mR3nn">the Drive folder</a>.</p>
+  <div class="figs">
+<figure><a href="photos/thumbs/PXL_20260608_075640243.jpg"><img src="photos/thumbs/PXL_20260608_075640243.jpg" loading="lazy" alt="Close up of one middle stage: motor, pinion, two large gears, band triangle below"></a><figcaption>Close up of one middle stage: motor, pinion, two large gears, band triangle below (075640243)</figcaption></figure>
+<figure><a href="photos/thumbs/PXL_20260608_075643158.jpg"><img src="photos/thumbs/PXL_20260608_075643158.jpg" loading="lazy" alt="Both middle stages from the back, lift partly raised"></a><figcaption>Both middle stages from the back, lift partly raised (075643158)</figcaption></figure>
+<figure><a href="photos/thumbs/PXL_20260608_075647396.jpg"><img src="photos/thumbs/PXL_20260608_075647396.jpg" loading="lazy" alt="Side view, arm about level. Best view for counting bar holes"></a><figcaption>Side view, arm about level. Best view for counting bar holes (075647396)</figcaption></figure>
+<figure><a href="photos/thumbs/PXL_20260608_075657228.jpg"><img src="photos/thumbs/PXL_20260608_075657228.jpg" loading="lazy" alt="Looking up at the upper stage and wire runs"></a><figcaption>Looking up at the upper stage and wire runs (075657228)</figcaption></figure>
+<figure><a href="photos/thumbs/PXL_20260608_075734353.jpg"><img src="photos/thumbs/PXL_20260608_075734353.jpg" loading="lazy" alt="Side view, lift fully raised"></a><figcaption>Side view, lift fully raised (075734353)</figcaption></figure>
+<figure><a href="photos/thumbs/PXL_20260608_075736012.jpg"><img src="photos/thumbs/PXL_20260608_075736012.jpg" loading="lazy" alt="Three-quarter view, fully raised"></a><figcaption>Three-quarter view, fully raised (075736012)</figcaption></figure>
+<figure><a href="photos/thumbs/PXL_20260608_075737118.jpg"><img src="photos/thumbs/PXL_20260608_075737118.jpg" loading="lazy" alt="Three-quarter view from the front, fully raised, both gear stacks visible"></a><figcaption>Three-quarter view from the front, fully raised, both gear stacks visible (075737118)</figcaption></figure>
+<figure><a href="photos/thumbs/PXL_20260608_075743055.jpg"><img src="photos/thumbs/PXL_20260608_075743055.jpg" loading="lazy" alt="Fully raised, side"></a><figcaption>Fully raised, side (075743055)</figcaption></figure>
+<figure><a href="photos/thumbs/PXL_20260608_075753269.jpg"><img src="photos/thumbs/PXL_20260608_075753269.jpg" loading="lazy" alt="Lift low, band triangle and wire runs"></a><figcaption>Lift low, band triangle and wire runs (075753269)</figcaption></figure>
+<figure><a href="photos/thumbs/PXL_20260608_075759985.jpg"><img src="photos/thumbs/PXL_20260608_075759985.jpg" loading="lazy" alt="Lift low, band triangle"></a><figcaption>Lift low, band triangle (075759985)</figcaption></figure>
+<figure><a href="photos/thumbs/PXL_20260608_075801426.jpg"><img src="photos/thumbs/PXL_20260608_075801426.jpg" loading="lazy" alt="Lift low, band triangle and zip ties, close"></a><figcaption>Lift low, band triangle and zip ties, close (075801426)</figcaption></figure>
+<figure><a href="photos/thumbs/PXL_20260608_075803269.jpg"><img src="photos/thumbs/PXL_20260608_075803269.jpg" loading="lazy" alt="Lift low, side, claw holding a game piece"></a><figcaption>Lift low, side, claw holding a game piece (075803269)</figcaption></figure>
+<figure><a href="photos/thumbs/PXL_20260608_075816984.jpg"><img src="photos/thumbs/PXL_20260608_075816984.jpg" loading="lazy" alt="Lift low, side, tower and gears"></a><figcaption>Lift low, side, tower and gears (075816984)</figcaption></figure>
+<figure><a href="photos/thumbs/PXL_20260608_075820632.jpg"><img src="photos/thumbs/PXL_20260608_075820632.jpg" loading="lazy" alt="Back view, lift low. Both drives and the X bracing"></a><figcaption>Back view, lift low. Both drives and the X bracing (075820632)</figcaption></figure>
+<figure><a href="photos/thumbs/PXL_20260608_075838395.jpg"><img src="photos/thumbs/PXL_20260608_075838395.jpg" loading="lazy" alt="Lift partly raised, claw holding a game piece"></a><figcaption>Lift partly raised, claw holding a game piece (075838395)</figcaption></figure>
+<figure><a href="photos/thumbs/PXL_20260608_075848274.jpg"><img src="photos/thumbs/PXL_20260608_075848274.jpg" loading="lazy" alt="Low angle from the front, lift folded down"></a><figcaption>Low angle from the front, lift folded down (075848274)</figcaption></figure>
+<figure><a href="photos/thumbs/PXL_20260608_075903114.jpg"><img src="photos/thumbs/PXL_20260608_075903114.jpg" loading="lazy" alt="Front view, lift folded down"></a><figcaption>Front view, lift folded down (075903114)</figcaption></figure>
+<figure><a href="photos/thumbs/PXL_20260608_075918632.jpg"><img src="photos/thumbs/PXL_20260608_075918632.jpg" loading="lazy" alt="Lift partly raised, side"></a><figcaption>Lift partly raised, side (075918632)</figcaption></figure>
+<figure><a href="photos/thumbs/PXL_20260608_075939188.jpg"><img src="photos/thumbs/PXL_20260608_075939188.jpg" loading="lazy" alt="Lift raised, next to a tall stack"></a><figcaption>Lift raised, next to a tall stack (075939188)</figcaption></figure>
+</div>
+  <p>The other photos in the folder show the intake (075624664, 075709867, 075710860, 075712604, 075718880, 075721961, 075725487) and the claw and wrist (075631486, 075633127, 075634489, 075636972, 075650539, 075828153). Clips 075237540, 075443639, 075508440 and 075520045 show the claw and wrist. Clips 075248831, 075348322 and 075402715 show the lift moving.</p>
+  <h3>Intake (7)</h3>
+  <div class="figs">
+    <figure><a href="photos/thumbs/PXL_20260608_075624664.jpg"><img src="photos/thumbs/PXL_20260608_075624664.jpg" loading="lazy" alt="Intake"></a><figcaption>075624664 · Intake</figcaption></figure>
+    <figure><a href="photos/thumbs/PXL_20260608_075709867.jpg"><img src="photos/thumbs/PXL_20260608_075709867.jpg" loading="lazy" alt="Intake"></a><figcaption>075709867 · Intake</figcaption></figure>
+    <figure><a href="photos/thumbs/PXL_20260608_075710860.jpg"><img src="photos/thumbs/PXL_20260608_075710860.jpg" loading="lazy" alt="Intake"></a><figcaption>075710860 · Intake</figcaption></figure>
+    <figure><a href="photos/thumbs/PXL_20260608_075712604.jpg"><img src="photos/thumbs/PXL_20260608_075712604.jpg" loading="lazy" alt="Intake"></a><figcaption>075712604 · Intake</figcaption></figure>
+    <figure><a href="photos/thumbs/PXL_20260608_075718880.jpg"><img src="photos/thumbs/PXL_20260608_075718880.jpg" loading="lazy" alt="Intake"></a><figcaption>075718880 · Intake</figcaption></figure>
+    <figure><a href="photos/thumbs/PXL_20260608_075721961.jpg"><img src="photos/thumbs/PXL_20260608_075721961.jpg" loading="lazy" alt="Intake"></a><figcaption>075721961 · Intake</figcaption></figure>
+    <figure><a href="photos/thumbs/PXL_20260608_075725487.jpg"><img src="photos/thumbs/PXL_20260608_075725487.jpg" loading="lazy" alt="Intake"></a><figcaption>075725487 · Intake</figcaption></figure>
+  </div>
+  <h3>Claw and wrist (6)</h3>
+  <div class="figs">
+    <figure><a href="photos/thumbs/PXL_20260608_075631486.jpg"><img src="photos/thumbs/PXL_20260608_075631486.jpg" loading="lazy" alt="Claw and wrist"></a><figcaption>075631486 · Claw and wrist</figcaption></figure>
+    <figure><a href="photos/thumbs/PXL_20260608_075633127.jpg"><img src="photos/thumbs/PXL_20260608_075633127.jpg" loading="lazy" alt="Claw and wrist"></a><figcaption>075633127 · Claw and wrist</figcaption></figure>
+    <figure><a href="photos/thumbs/PXL_20260608_075634489.jpg"><img src="photos/thumbs/PXL_20260608_075634489.jpg" loading="lazy" alt="Claw and wrist"></a><figcaption>075634489 · Claw and wrist</figcaption></figure>
+    <figure><a href="photos/thumbs/PXL_20260608_075636972.jpg"><img src="photos/thumbs/PXL_20260608_075636972.jpg" loading="lazy" alt="Claw and wrist"></a><figcaption>075636972 · Claw and wrist</figcaption></figure>
+    <figure><a href="photos/thumbs/PXL_20260608_075650539.jpg"><img src="photos/thumbs/PXL_20260608_075650539.jpg" loading="lazy" alt="Claw and wrist"></a><figcaption>075650539 · Claw and wrist</figcaption></figure>
+    <figure><a href="photos/thumbs/PXL_20260608_075828153.jpg"><img src="photos/thumbs/PXL_20260608_075828153.jpg" loading="lazy" alt="Claw and wrist"></a><figcaption>075828153 · Claw and wrist</figcaption></figure>
+  </div>
+  <h3>Other parts of the robot (2)</h3>
+  <div class="figs">
+    <figure><a href="photos/thumbs/PXL_20260608_075627294.jpg"><img src="photos/thumbs/PXL_20260608_075627294.jpg" loading="lazy" alt="Not used for the steps"></a><figcaption>075627294 · Not used for the steps</figcaption></figure>
+    <figure><a href="photos/thumbs/PXL_20260608_075704637.jpg"><img src="photos/thumbs/PXL_20260608_075704637.jpg" loading="lazy" alt="Not used for the steps"></a><figcaption>075704637 · Not used for the steps</figcaption></figure>
+  </div>
+  <h3>Clips: claw and wrist (4)</h3>
+  <div class="figs">
+    <figure><video controls muted playsinline preload="none" poster="photos/thumbs/clips/PXL_20260608_075237540.jpg"><source src="photos/thumbs/clips/PXL_20260608_075237540.mp4" type="video/mp4"></video><figcaption>clip 075237540 · Claw and wrist moving</figcaption></figure>
+    <figure><video controls muted playsinline preload="none" poster="photos/thumbs/clips/PXL_20260608_075443639.jpg"><source src="photos/thumbs/clips/PXL_20260608_075443639.mp4" type="video/mp4"></video><figcaption>clip 075443639 · Claw and wrist moving</figcaption></figure>
+    <figure><video controls muted playsinline preload="none" poster="photos/thumbs/clips/PXL_20260608_075508440.jpg"><source src="photos/thumbs/clips/PXL_20260608_075508440.mp4" type="video/mp4"></video><figcaption>clip 075508440 · Claw and wrist moving</figcaption></figure>
+    <figure><video controls muted playsinline preload="none" poster="photos/thumbs/clips/PXL_20260608_075520045.jpg"><source src="photos/thumbs/clips/PXL_20260608_075520045.mp4" type="video/mp4"></video><figcaption>clip 075520045 · Claw and wrist moving</figcaption></figure>
+  </div>
+  <h3>Clips: lift moving (3)</h3>
+  <div class="figs">
+    <figure><video controls muted playsinline preload="none" poster="photos/thumbs/clips/PXL_20260608_075248831.jpg"><source src="photos/thumbs/clips/PXL_20260608_075248831.mp4" type="video/mp4"></video><figcaption>clip 075248831 · Lift moving</figcaption></figure>
+    <figure><video controls muted playsinline preload="none" poster="photos/thumbs/clips/PXL_20260608_075348322.jpg"><source src="photos/thumbs/clips/PXL_20260608_075348322.mp4" type="video/mp4"></video><figcaption>clip 075348322 · Lift moving</figcaption></figure>
+    <figure><video controls muted playsinline preload="none" poster="photos/thumbs/clips/PXL_20260608_075402715.jpg"><source src="photos/thumbs/clips/PXL_20260608_075402715.mp4" type="video/mp4"></video><figcaption>clip 075402715 · Lift moving</figcaption></figure>
+  </div>
+  <p class="src">Clips are shrunk to 480 px with no sound. The full-size clips are in the Drive folder.</p>
+
+<h2 id="questions">6. Open questions</h2>
+  <ol class="questions">
+    <li><strong>Gear tooth counts.</strong> The large gears look like 84T and the pinions look like 12T. We couldn't count the teeth. Count them on a real gear next to the photo, or ask him.</li>
+    <li><strong>Which bar each gear locks to.</strong> The video only says "gear on the top one, gear on the bottom one" <span class="src">(<a href="https://www.youtube.com/watch?v=yeSnvilI__k&amp;t=296s">video 4:56</a>)</span>. Each gear is screwed to a C-channel <span class="src">(<a href="photos/thumbs/PXL_20260608_075640243.jpg">photo 075640243</a>)</span>. We read it as lower gear on the lower stage's top bar and upper gear on the upper stage's bottom bar. Confirm in person or with a better photo.</li>
+    <li><strong>Bar lengths.</strong> About 20 holes between pivots is an estimate from one side photo. It could be off by 2 or 3 holes either way. The upper stage length is also an estimate.</li>
+    <li><strong>Pivot spacing</strong> on the tower, middle stage and carriage (about 3.5 to 4 holes) is an estimate.</li>
+    <li><strong>Rubber bands.</strong> The size, the count and the exact post holes are not given or shown clearly.</li>
+    <li><strong>Hard stop.</strong> He says to have one <span class="src">(<a href="https://www.youtube.com/watch?v=yeSnvilI__k&amp;t=212s">video 3:32</a>)</span>. Its location isn't clear in the photos.</li>
+    <li><strong>Motor port and direction.</strong> Not shown. One motor will likely need to be reversed in code.</li>
+    <li><strong>Bar type.</strong> The bars look like C-channel, 2 holes wide. Some could be 1x3x1. Check before you buy or cut.</li>
+    <li><strong>Full height vs. the Override limit.</strong> Not measurable from the photos. The limit is 50 in (Override manual v2.1, &lt;SG3&gt;).</li>
+    <li><strong>Pivot hardware.</strong> Screw joints or shafts with bearings? The close-ups don't settle it.</li>
+  </ol>
+</main>
+<footer>Notes by team 18884G. Designs and photos © Joseph973. Not affiliated with Joseph973 or VEX Robotics.</footer>
+</body>
+</html>

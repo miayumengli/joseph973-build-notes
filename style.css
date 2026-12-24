@@ -1,0 +1,120 @@
+/* Shared grayscale style for the Joseph973 build notes. No color: grey, black, white only. */
+:root {
+  --ink: #111;
+  --muted: #555;
+  --line: #ccc;
+  --soft: #f3f3f3;
+  --paper: #fff;
+  --max: 900px;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+}
+a { color: var(--ink); }
+a:hover { text-decoration-thickness: 2px; }
+
+header.site {
+  border-bottom: 1px solid var(--line);
+  padding: 10px 20px;
+  font-size: 14px;
+}
+header.site nav { max-width: var(--max); margin: 0 auto; display: flex; flex-wrap: wrap; gap: 6px 18px; }
+header.site a { text-decoration: none; }
+header.site a[aria-current="page"] { font-weight: 700; text-decoration: underline; }
+
+main { max-width: var(--max); margin: 0 auto; padding: 24px 20px 64px; }
+h1 { font-size: 30px; line-height: 1.2; margin: 8px 0 4px; }
+h2 { font-size: 22px; margin: 40px 0 10px; padding-top: 8px; border-top: 2px solid var(--ink); }
+h3 { font-size: 18px; margin: 26px 0 8px; }
+.subtitle { color: var(--muted); margin: 0 0 18px; }
+
+/* Source / credit box at the top of each page */
+.credit {
+  border: 1px solid var(--line);
+  background: var(--soft);
+  padding: 12px 16px;
+  font-size: 14px;
+}
+.credit p { margin: 4px 0; }
+
+/* Table of contents */
+nav.toc { margin: 18px 0; font-size: 15px; }
+nav.toc ol { margin: 4px 0; padding-left: 22px; columns: 2; column-gap: 32px; }
+@media (max-width: 600px) { nav.toc ol { columns: 1; } }
+
+/* Source tags: (video 1:23), (photo NAME), (estimated from photo) */
+.src {
+  font-size: 12px;
+  color: var(--muted);
+  white-space: nowrap;
+}
+.src.est { font-style: italic; }
+.src.est::before { content: "≈ "; }
+
+/* Notes and warnings, told apart by border style, not color */
+.note, .warn {
+  padding: 10px 14px;
+  margin: 14px 0;
+  border-left: 4px solid var(--ink);
+  background: var(--soft);
+}
+.warn { border-left-style: double; border-left-width: 6px; }
+.note > :first-child, .warn > :first-child { margin-top: 0; }
+.note > :last-child, .warn > :last-child { margin-bottom: 0; }
+
+/* Tables (parts list, key numbers) */
+table { border-collapse: collapse; width: 100%; margin: 12px 0; font-size: 15px; }
+th, td { border: 1px solid var(--line); padding: 6px 8px; text-align: left; vertical-align: top; }
+th { background: var(--soft); }
+.table-wrap { overflow-x: auto; }
+
+/* Build steps */
+.step {
+  border: 1px solid var(--line);
+  padding: 4px 16px 12px;
+  margin: 18px 0;
+  page-break-inside: avoid;
+}
+.step h3 { margin-top: 12px; }
+
+/* Photos: click a thumbnail to open the full-size file */
+.figs { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 10px; margin: 10px 0; }
+figure { margin: 0; }
+figure img, figure video {
+  width: 100%;
+  height: auto;
+  display: block;
+  border: 1px solid var(--line);
+  filter: grayscale(100%);
+}
+figcaption { font-size: 12px; color: var(--muted); margin-top: 4px; }
+
+/* Open questions */
+ol.questions li { margin: 6px 0; }
+
+footer {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 16px 20px 40px;
+  border-top: 1px solid var(--line);
+  font-size: 13px;
+  color: var(--muted);
+}
+
+/* Landing page cards */
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; margin-top: 20px; }
+.card { border: 1px solid var(--ink); padding: 0 0 12px; text-decoration: none; display: block; }
+.card img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; filter: grayscale(100%); border-bottom: 1px solid var(--ink); }
+.card h2 { border: 0; margin: 10px 14px 4px; font-size: 19px; padding: 0; }
+.card p { margin: 0 14px; font-size: 14px; color: var(--muted); }
+
+@media print {
+  header.site, nav.toc { display: none; }
+  h2 { page-break-after: avoid; }
+  a { text-decoration: none; }
+}

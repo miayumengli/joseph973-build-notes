@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cascade Elevator: Build Notes (Joseph973, VEX Override)</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="site"><nav>
+  <a href="../index.html">Home</a>
+  <a href="../claw/index.html">Ratcheting claw</a>
+  <a href="index.html" aria-current="page">Cascade elevator</a>
+  <a href="../intake/index.html">Intake</a>
+  <a href="../dr4b/index.html">DR4B</a>
+</nav></header>
+<main>
+  <h1>Cascade / Continuous Elevator</h1>
+  <p class="subtitle">How to build the two C-channel slide styles from Joseph973's elevator video, plus the basics of cascade and continuous rigging.</p>
+
+  <div class="credit">
+    <p>Video: <a href="https://www.youtube.com/watch?v=mkzAkOmhDP8">CASCADE ELEVATOR Explanation - By Joseph973 | VEX Override</a> (8:04, posted 2026-11-06).</p>
+    <p>Photos: <a href="https://drive.google.com/drive/folders/16uBx1WKUQm2ZZ1jJzMJFYxUOqFX3MKRt">Joseph973's public Drive folder</a> (full-size photos and the 3 short clips).</p>
+    <p>Design, video and photos by <strong>Joseph973</strong>.</p>
+    <p>Source tags: <span class="src">(video m:ss)</span> means he says it at that time (click to jump there). <span class="src">(photo NAME)</span> means you can see it in that photo. <span class="src est">estimated from photo</span> means it is our read of a photo, not confirmed.</p>
+  </div>
+
+  <nav class="toc" aria-label="Contents">
+    <strong>Contents</strong>
+    <ol>
+      <li><a href="#first">Read this first</a></li>
+      <li><a href="#chapters">Video chapters</a></li>
+      <li><a href="#rigging">Cascade vs continuous</a></li>
+      <li><a href="#styles">The two slide styles</a></li>
+      <li><a href="#parts">Parts list</a></li>
+      <li><a href="#steps">Build steps</a></li>
+      <li><a href="#tips">Tuning and failure tips</a></li>
+      <li><a href="#photos">Photo index</a></li>
+      <li><a href="#questions">Open questions</a></li>
+    </ol>
+  </nav>
+
+  <h2 id="first">Read this first</h2>
+  <div class="warn">
+    <p>The video and photos only cover the slides: two ways to make C-channels slide past each other, plus oiling and side play. The photos show two bare 2-stage slides lying flat on a desk. There are no pulleys, no string, no motor and no rubber bands in any photo.</p>
+    <p>The video talks about cascade and continuous rigging but never shows or measures it. So this page can tell you how to build the slides. The rigging part is only the idea. You will have to pick sizes yourselves.</p>
+    <p>The video gives no numbers at all: no lengths, hole counts, motor, cartridge, pulley or sprocket sizes.</p>
+  </div>
+
+  <h2 id="chapters">Video chapters</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Time</th><th>Chapter</th></tr></thead>
+    <tbody>
+      <tr><td><span class="src"><a href="https://www.youtube.com/watch?v=mkzAkOmhDP8&amp;t=0s">(video 0:00)</a></span></td><td>Sliding on top design</td></tr>
+      <tr><td><span class="src"><a href="https://www.youtube.com/watch?v=mkzAkOmhDP8&amp;t=88s">(video 1:28)</a></span></td><td>Interlocking channel design</td></tr>
+      <tr><td><span class="src"><a href="https://www.youtube.com/watch?v=mkzAkOmhDP8&amp;t=213s">(video 3:33)</a></span></td><td>Reducing friction</td></tr>
+      <tr><td><span class="src"><a href="https://www.youtube.com/watch?v=mkzAkOmhDP8&amp;t=320s">(video 5:20)</a></span></td><td>Minimizing side play</td></tr>
+      <tr><td><span class="src"><a href="https://www.youtube.com/watch?v=mkzAkOmhDP8&amp;t=346s">(video 5:46)</a></span></td><td>Rigging and stringing</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2 id="rigging">Cascade vs continuous</h2>
+  <p><strong>Cascade.</strong> Each stage is tied by string to the next stage <span class="src"><a href="https://www.youtube.com/watch?v=mkzAkOmhDP8&amp;t=351s">(video 5:51)</a></span>. When the motor pulls stage 1, stage 1 pulls stage 2, and so on. All stages go up at the same time <span class="src"><a href="https://www.youtube.com/watch?v=mkzAkOmhDP8&amp;t=364s">(video 6:04)</a></span>. Most teams do this <span class="src"><a href="https://www.youtube.com/watch?v=mkzAkOmhDP8&amp;t=351s">(video 5:51)</a></span>.</p>
+  <p><strong>Continuous.</strong> One long string runs from the motor, around all the stages, and back to the motor <span class="src"><a href="https://www.youtube.com/watch?v=mkzAkOmhDP8&amp;t=369s">(video 6:09)</a></span>. It lifts the last stage first, then the next one, and so on. Really it lifts whichever stage has the least friction first <span class="src"><a href="https://www.youtube.com/watch?v=mkzAkOmhDP8&amp;t=379s">(video 6:19)</a></span>. The upside is a slightly lower center of gravity, since only the top stage is up early. He says that in practice it "probably doesn't have that much of an effect" <span class="src"><a href="https://www.youtube.com/watch?v=mkzAkOmhDP8&amp;t=401s">(video 6:41)</a></span>.</p>
+  <p><strong>Which to pick.</strong> Cascade is often nicer. Each string is short, so you can tune the stretch on each one. With continuous, stretch adds up along one long string <span class="src"><a href="https://www.youtube.com/watch?v=mkzAkOmhDP8&amp;t=405s">(video 6:45–6:56)</a></span>. Kevlar string barely stretches, and a lot of teams use it <span class="src"><a href="https://www.youtube.com/watch?v=mkzAkOmhDP8&amp;t=417s">(video 6:57)</a></span>.</p>
+  <p><strong>Powered down or gravity down.</strong></p>
+  <ul>
+    <li>Powered up only: pulleys on the top only. Gravity brings it down <span class="src"><a href="https://www.youtube.com/watch?v=mkzAkOmhDP8&amp;t=453s">(video 7:33)</a></span>.</li>
+    <li>Powered both ways: you string it down too. That needs pulleys at the top and the bottom and is more complex <span class="src"><a href="https://www.youtube.com/watch?v=mkzAkOmhDP8&amp;t=446s">(video 7:26–7:31)</a></span>.</li>
+    <li>Pulleys usually go right on the ends of the stages <span class="src"><a href="https://www.youtube.com/watch?v=mkzAkOmhDP8&amp;t=438s">(video 7:18)</a></span>.</li>
+  </ul>
+  <div class="warn"><p>If gravity brings it down, don't let it drop too fast. The string can jump off the pulleys <span class="src"><a href="https://www.youtube.com/watch?v=mkzAkOmhDP8&amp;t=460s">(video 7:40)</a></span>.</p></div>
+
+  <h2 id="styles">The two slide styles</h2>
+  <h3>A. Sliding on top</h3>
+  <p>Each channel slides on top of the one below it. The moving channel rides on the flange of the fixed one <span class="src"><a href="https://www.youtube.com/watch?v=mkzAkOmhDP8&amp;t=15s">(video 0:15)</a></span> <span class="src">(photo PXL_20261105_010139250)</span> <span class="src">(photo PXL_20261105_010158073)</span>. A bearing flat with a spacer on a screw keeps the two in line <span class="src"><a href="https://www.youtube.com/watch?v=mkzAkOmhDP8&amp;t=24s">(video 0:24)</a></span>. For which way the open sides face, see <a href="#step-3">step 3</a>.</p>
+  <ul>
+    <li>Plus: you can put screws in the edge holes, not just the middle holes. That makes it easy to mount pulleys and hard stops <span class="src"><a href="https://www.youtube.com/watch?v=mkzAkOmhDP8&amp;t=54s">(video 0:54)</a></span>.</li>
+  </ul>
+  <h3>B. Interlocking</h3>
+  <p>The two channels slide interlocked with each other instead of on top <span class="src"><a href="https://www.youtube.com/watch?v=mkzAkOmhDP8&amp;t=89s">(video 1:29–1:37)</a></span> <span class="src">(photo PXL_20261105_015019797.MP)</span> <span class="src">(photo PXL_20261105_015122531)</span>. Which channel faces which way is not clear in the photos; see <a href="#questions">Open questions</a>. Small black square plastic parts set the gap <span class="src"><a href="https://www.youtube.com/watch?v=mkzAkOmhDP8&amp;t=106s">(video 1:46)</a></span>. He says they come in the Clawbot / Hero Bot kit, or whatever competition kit you have <span class="src"><a href="https://www.youtube.com/watch?v=mkzAkOmhDP8&amp;t=109s">(video 1:49–1:53)</a></span>.</p>
+  <ul>
+    <li>Minus: screw heads hit the other channel, so hard stops, pulleys and string are harder to mount <span class="src"><a href="https://www.youtube.com/watch?v=mkzAkOmhDP8&amp;t=160s">(video 2:40)</a></span>. Some teams use a screw with a very thin spacer in place of the black squares <span class="src"><a href="https://www.youtube.com/watch?v=mkzAkOmhDP8&amp;t=192s">(video 3:12)</a></span>.</li>
+    <li>He says it "works really really well" <span class="src"><a href="https://www.youtube.com/watch?v=mkzAkOmhDP8&amp;t=102s">(video 1:42)</a></span>.</li>
+  </ul>
+  <div class="figs">
+    <figure><a href="photos/thumbs/PXL_20261105_015137703.jpg"><img src="photos/thumbs/PXL_20261105_015137703.jpg" loading="lazy" alt="Both slide prototypes side by side on a desk, oil bottle behind"></a><figcaption>Both styles side by side.</figcaption></figure>
+  </div>
+
+  <h2 id="parts">Parts list</h2>
+  <p>Counts are for one 2-stage slide set like the ones in the photos. None of the counts are from the video.</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Part</th><th>Size</th><th>Count</th><th>Source</th></tr></thead>
+    <tbody>
+      <tr><td>C-channel, 1x2x1 style, brand new and straight</td><td>35 holes (full length) on the style B outer channel; others not counted</td><td>4 (2 per side)</td><td><span class="src">(photo PXL_20261105_010139250)</span> <span class="src">(photo PXL_20261105_015019797.MP)</span>; profile and 35-hole count <span class="src est">estimated from photo PXL_20261105_015019797.MP, counted by the notch every 5 holes</span></td></tr>
+      <tr><td>Cross brace between the two sides</td><td>length not given</td><td>2 per stage (about 4 total)</td><td><span class="src est">estimated from photo PXL_20261105_010220167</span></td></tr>
+      <tr><td>Bearing flat, black, 3 holes (style A guide and hard stop)</td><td>3-hole</td><td>2 (one per side)</td><td><span class="src">(photo PXL_20261105_010147952)</span> <span class="src">(photo PXL_20261105_010158073)</span></td></tr>
+      <tr><td>Spacer on the bearing flat's top screw (style A)</td><td>thickness not given</td><td>2</td><td><span class="src"><a href="https://www.youtube.com/watch?v=mkzAkOmhDP8&amp;t=28s">(video 0:28)</a></span>; <span class="src est">estimated from photo PXL_20261105_010158073</span></td></tr>
+      <tr><td>Black square plastic guide with a hex pocket (style B)</td><td>kit part</td><td>about 5 per side</td><td><span class="src"><a href="https://www.youtube.com/watch?v=mkzAkOmhDP8&amp;t=109s">(video 1:49)</a></span>; count <span class="src est">estimated from photo PXL_20261105_015019797.MP</span></td></tr>
+      <tr><td>Screws and keps nuts</td><td>8-32 assumed</td><td>as needed</td><td><span class="src">(photo PXL_20261105_010147952)</span>; thread size not confirmed</td></tr>
+      <tr><td>Light oil, e.g. 3-in-One, or grease</td><td>—</td><td>a little</td><td><span class="src"><a href="https://www.youtube.com/watch?v=mkzAkOmhDP8&amp;t=260s">(video 4:20)</a></span> <span class="src">(photo PXL_20261105_010147952)</span></td></tr>
+      <tr><td>Paper towel</td><td>—</td><td>1</td><td><span class="src"><a href="https://www.youtube.com/watch?v=mkzAkOmhDP8&amp;t=260s">(video 4:20)</a></span></td></tr>
+      <tr><td>String (Kevlar suggested), pulleys, motor</td><td>not given</td><td>not given</td><td><span class="src"><a href="https://www.youtube.com/watch?v=mkzAkOmhDP8&amp;t=417s">(video 6:57)</a></span> <span class="src"><a href="https://www.youtube.com/watch?v=mkzAkOmhDP8&amp;t=438s">(video 7:18)</a></span>; not in any photo</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2 id="steps">Build steps</h2>
+
+  <h3>Before you start</h3>
+  <div class="step" id="step-1">
+    <h3>Step 1</h3>
+    <p>Pick the straightest C-channels you have. New out of the box is best. Even a small bend causes a lot of friction <span class="src"><a href="https://www.youtube.com/watch?v=mkzAkOmhDP8&amp;t=215s">(video 3:35)</a></span>.</p>
+  </div>
+  <div class="step" id="step-2">
+    <h3>Step 2</h3>
+    <div class="note"><p>Our tip, not from the video: lay each channel on a flat table and look down its length. Set aside any that rock or bow.</p></div>
+  </div>
+
+  <h3>Style A: sliding on top</h3>
+  <div class="step" id="step-3">
+    <h3>Step 3</h3>
+    <p>Take the fixed (outer) channel. In the photos the slide lies flat on a desk, with each channel standing on its edge and the open sides facing in toward the middle of the frame <span class="src">(photo PXL_20261105_010139250)</span>.</p>
+    <div class="figs">
+      <figure><a href="photos/thumbs/PXL_20261105_010139250.jpg"><img src="photos/thumbs/PXL_20261105_010139250.jpg" loading="lazy" alt="Style A slide collapsed, two channels stacked on each side with cross braces"></a><figcaption>Style A, collapsed.</figcaption></figure>
+    </div>
+  </div>
+  <div class="step" id="step-4">
+    <h3>Step 4</h3>
+    <p>Stack the moving channel on the fixed one so the two slide on their flange surfaces, "on top of each other" <span class="src"><a href="https://www.youtube.com/watch?v=mkzAkOmhDP8&amp;t=15s">(video 0:15–0:19)</a></span> <span class="src">(photo PXL_20261105_010158073)</span>.</p>
+    <div class="figs">
+      <figure><a href="photos/thumbs/PXL_20261105_010158073.jpg"><img src="photos/thumbs/PXL_20261105_010158073.jpg" loading="lazy" alt="End view of style A showing one channel stacked on another with a bearing flat"></a><figcaption>Style A from the end.</figcaption></figure>
+    </div>
+  </div>
+  <div class="step" id="step-5">
+    <h3>Step 5</h3>
+    <p>Near the end of the fixed channel, bolt a 3-hole bearing flat to the fixed channel's face. Use the bottom two holes with keps nuts <span class="src">(photo PXL_20261105_010147952)</span> <span class="src">(photo PXL_20261105_010158073)</span>.</p>
+    <div class="figs">
+      <figure><a href="photos/thumbs/PXL_20261105_010147952.jpg"><img src="photos/thumbs/PXL_20261105_010147952.jpg" loading="lazy" alt="Style A bearing flat bolted to the lower channel, oil bottle nearby"></a><figcaption>Bearing flat near the end of the fixed channel.</figcaption></figure>
+      <figure><a href="photos/thumbs/crop_A_bearing_flat.jpg"><img src="photos/thumbs/crop_A_bearing_flat.jpg" loading="lazy" alt="Close-up of the 3-hole bearing flat with keps nuts in the bottom two holes"></a><figcaption>Close-up (our crop of PXL_20261105_010147952).</figcaption></figure>
+    </div>
+  </div>
+  <div class="step" id="step-6">
+    <h3>Step 6</h3>
+    <p>Put a screw with a spacer in the bearing flat's top hole. It should sit over the moving channel's edge and hold it in <span class="src"><a href="https://www.youtube.com/watch?v=mkzAkOmhDP8&amp;t=24s">(video 0:24)</a></span> <span class="src est">estimated from photo PXL_20261105_010158073</span>. He says the spacer happens to give "just the perfect distance" with a little wiggle room <span class="src"><a href="https://www.youtube.com/watch?v=mkzAkOmhDP8&amp;t=30s">(video 0:30)</a></span>.</p>
+    <div class="figs">
+      <figure><a href="photos/thumbs/crop_A_spacer_end.jpg"><img src="photos/thumbs/crop_A_spacer_end.jpg" loading="lazy" alt="Close-up of the bearing flat top hole with a round spacer behind the nut"></a><figcaption>Top screw and spacer (our crop of PXL_20261105_010158073).</figcaption></figure>
+    </div>
+  </div>
+  <div class="step" id="step-7">
+    <h3>Step 7</h3>
+    <p>Do the same on the other side.</p>
+  </div>
+  <div class="step" id="step-8">
+    <h3>Step 8</h3>
+    <p>Add cross braces between the left and right fixed channels, and between the left and right moving channels <span class="src">(photo PXL_20261105_010220167)</span>. Keep the frame square.</p>
+    <div class="figs">
+      <figure><a href="photos/thumbs/PXL_20261105_010220167.jpg"><img src="photos/thumbs/PXL_20261105_010220167.jpg" loading="lazy" alt="Style A slide extended, showing the cross braces on each stage"></a><figcaption>Style A, extended.</figcaption></figure>
+    </div>
+  </div>
+  <div class="step" id="step-9">
+    <h3>Step 9</h3>
+    <p>Add hard stops at the top and bottom of the travel <span class="src"><a href="https://www.youtube.com/watch?v=mkzAkOmhDP8&amp;t=39s">(video 0:39)</a></span>. The bearing flat itself acts as one stop in the photos <span class="src est">estimated from photo PXL_20261105_010220167</span>.</p>
+  </div>
+  <div class="step" id="step-10">
+    <h3>Step 10</h3>
+    <p>Add more stages the same way if you need more height <span class="src"><a href="https://www.youtube.com/watch?v=mkzAkOmhDP8&amp;t=47s">(video 0:47)</a></span>.</p>
+  </div>
+
+  <h3>Style B: interlocking</h3>
+  <div class="step" id="step-11">
+    <h3>Step 11</h3>
+    <p>Take the fixed channel. Its exact orientation is hard to read from the photos; see <a href="#questions">Open questions</a>.</p>
+    <div class="figs">
+      <figure><a href="photos/thumbs/PXL_20261105_015019797.MP.jpg"><img src="photos/thumbs/PXL_20261105_015019797.MP.jpg" loading="lazy" alt="Style B slide from the side, black square guides along one channel"></a><figcaption>Style B from the side.</figcaption></figure>
+    </div>
+  </div>
+  <div class="step" id="step-12">
+    <h3>Step 12</h3>
+    <p>Bolt the black square guides to one channel's face, close to its flange. A screw goes through each guide's hex pocket <span class="src">(photo PXL_20261105_015122531)</span>. Space them along the full length. He used about 5 per side and says you could use more <span class="src"><a href="https://www.youtube.com/watch?v=mkzAkOmhDP8&amp;t=131s">(video 2:11)</a></span> <span class="src est">estimated from photo PXL_20261105_015019797.MP</span>.</p>
+    <div class="figs">
+      <figure><a href="photos/thumbs/PXL_20261105_015122531.jpg"><img src="photos/thumbs/PXL_20261105_015122531.jpg" loading="lazy" alt="Style B seen from above along the channel, square guides with screws"></a><figcaption>Guides from above.</figcaption></figure>
+      <figure><a href="photos/thumbs/crop_B_square_guide.jpg"><img src="photos/thumbs/crop_B_square_guide.jpg" loading="lazy" alt="Close-up of one square plastic guide with a hex pocket and screw"></a><figcaption>One guide (our crop of PXL_20261105_015122531).</figcaption></figure>
+    </div>
+  </div>
+  <div class="step" id="step-13">
+    <h3>Step 13</h3>
+    <p>Slide the other channel's edge into the gap between the guides and the first channel's edge. He says the C-channel fits "just like perfectly" in that gap <span class="src"><a href="https://www.youtube.com/watch?v=mkzAkOmhDP8&amp;t=119s">(video 1:59–2:06)</a></span> <span class="src">(photo PXL_20261105_015127226)</span>.</p>
+    <div class="figs">
+      <figure><a href="photos/thumbs/PXL_20261105_015127226.jpg"><img src="photos/thumbs/PXL_20261105_015127226.jpg" loading="lazy" alt="Low angle along style B showing guides between the two channels"></a><figcaption>Low angle along the channel.</figcaption></figure>
+    </div>
+  </div>
+  <div class="step" id="step-14">
+    <h3>Step 14</h3>
+    <p>Add a bearing flat at one end as a hard stop <span class="src est">estimated from photo PXL_20261105_015019797.MP, left end</span>.</p>
+  </div>
+  <div class="step" id="step-15">
+    <h3>Step 15</h3>
+    <p>Add cross braces on each stage <span class="src">(photo PXL_20261105_015029829)</span>.</p>
+    <div class="figs">
+      <figure><a href="photos/thumbs/PXL_20261105_015029829.jpg"><img src="photos/thumbs/PXL_20261105_015029829.jpg" loading="lazy" alt="Style B slide extended past the edge of the desk"></a><figcaption>Style B, extended.</figcaption></figure>
+    </div>
+  </div>
+  <div class="step" id="step-16">
+    <h3>Step 16</h3>
+    <p>Add top and bottom hard stops.</p>
+    <div class="warn"><p>Watch for screw heads hitting the other channel <span class="src"><a href="https://www.youtube.com/watch?v=mkzAkOmhDP8&amp;t=176s">(video 2:56)</a></span>.</p></div>
+  </div>
+
+  <h3>Both styles: oil it</h3>
+  <div class="step" id="step-17">
+    <h3>Step 17</h3>
+    <p>Put a few drops of oil on a paper towel. Grease works too, but picks up more dust <span class="src"><a href="https://www.youtube.com/watch?v=mkzAkOmhDP8&amp;t=260s">(video 4:20)</a></span>.</p>
+  </div>
+  <div class="step" id="step-18">
+    <h3>Step 18</h3>
+    <p>Rub it on part of the sliding faces. Not the whole length <span class="src"><a href="https://www.youtube.com/watch?v=mkzAkOmhDP8&amp;t=280s">(video 4:40)</a></span>.</p>
+  </div>
+  <div class="step" id="step-19">
+    <h3>Step 19</h3>
+    <p>Slide the stage back and forth "like a hundred times" to spread it <span class="src"><a href="https://www.youtube.com/watch?v=mkzAkOmhDP8&amp;t=284s">(video 4:44)</a></span>. Add more oil if needed.</p>
+  </div>
+  <div class="step" id="step-20">
+    <h3>Step 20</h3>
+    <p>Do this on every stage <span class="src"><a href="https://www.youtube.com/watch?v=mkzAkOmhDP8&amp;t=296s">(video 4:56)</a></span>.</p>
+  </div>
+
+  <h3>Rigging (idea only; no photos)</h3>
+  <div class="step" id="step-21">
+    <h3>Step 21</h3>
+    <p>Cascade: tie a string from each stage to the next one so each stage pulls the next one up <span class="src"><a href="https://www.youtube.com/watch?v=mkzAkOmhDP8&amp;t=353s">(video 5:53)</a></span>.</p>
+  </div>
+  <div class="step" id="step-22">
+    <h3>Step 22</h3>
+    <p>Continuous: run one string from the motor, around every stage, and back to the motor <span class="src"><a href="https://www.youtube.com/watch?v=mkzAkOmhDP8&amp;t=369s">(video 6:09)</a></span>.</p>
+  </div>
+  <div class="step" id="step-23">
+    <h3>Step 23</h3>
+    <p>Mount pulleys right on the stage ends <span class="src"><a href="https://www.youtube.com/watch?v=mkzAkOmhDP8&amp;t=438s">(video 7:18)</a></span>. Top only if gravity brings it down. Top and bottom if you power it down <span class="src"><a href="https://www.youtube.com/watch?v=mkzAkOmhDP8&amp;t=446s">(video 7:26)</a></span>.</p>
+  </div>
+
+  <h2 id="tips">Tuning and failure tips</h2>
+  <div class="note"><p><strong>Gravity test.</strong> Hold the slide up and let go. It should slide down on its own. If you have to force it, there is too much friction <span class="src"><a href="https://www.youtube.com/watch?v=mkzAkOmhDP8&amp;t=232s">(video 3:52)</a></span> <span class="src"><a href="https://www.youtube.com/watch?v=mkzAkOmhDP8&amp;t=249s">(video 4:09)</a></span>. Clip PXL_20261105_015103452.mp4 in the <a href="https://drive.google.com/drive/folders/16uBx1WKUQm2ZZ1jJzMJFYxUOqFX3MKRt">Drive folder</a> shows this.</p></div>
+  <div class="warn"><p><strong>Bent channel.</strong> If one spot binds, swap that channel for a new one <span class="src"><a href="https://www.youtube.com/watch?v=mkzAkOmhDP8&amp;t=218s">(video 3:38)</a></span>.</p></div>
+  <div class="note"><p><strong>Side play.</strong> Keep side-to-side wiggle as small as you can. Some wiggle is needed or it will bind. Aim for "a tiny bit" <span class="src"><a href="https://www.youtube.com/watch?v=mkzAkOmhDP8&amp;t=319s">(video 5:19–5:44)</a></span>. Clips PXL_20261105_010158921.TS.mp4 and PXL_20261105_015050850.mp4 in the Drive folder show the slides moving.</p></div>
+  <div class="note"><p><strong>String stretch.</strong> Use Kevlar so it stays tight <span class="src"><a href="https://www.youtube.com/watch?v=mkzAkOmhDP8&amp;t=417s">(video 6:57)</a></span>. With cascade you can tune the stretch on each string on its own <span class="src"><a href="https://www.youtube.com/watch?v=mkzAkOmhDP8&amp;t=410s">(video 6:50)</a></span>.</p></div>
+  <div class="warn"><p><strong>String falls off.</strong> If it drops too fast on the way down, the string can come off the pulleys. Slow it down when you practice <span class="src"><a href="https://www.youtube.com/watch?v=mkzAkOmhDP8&amp;t=460s">(video 7:40)</a></span>.</p></div>
+  <div class="note"><p><strong>Oil vs grease.</strong> Oil collects less dust <span class="src"><a href="https://www.youtube.com/watch?v=mkzAkOmhDP8&amp;t=265s">(video 4:25)</a></span>.</p></div>
+
+  <h2 id="photos">Photo index</h2>
+  <p>Click a photo for a larger copy. Full-size photos and the three clips are in the <a href="https://drive.google.com/drive/folders/16uBx1WKUQm2ZZ1jJzMJFYxUOqFX3MKRt">Drive folder</a>.</p>
+  <div class="figs">
+    <figure><a href="photos/thumbs/PXL_20261105_010139250.jpg"><img src="photos/thumbs/PXL_20261105_010139250.jpg" loading="lazy" alt="Style A slide collapsed"></a><figcaption>PXL_20261105_010139250: style A, whole slide, collapsed.</figcaption></figure>
+    <figure><a href="photos/thumbs/PXL_20261105_010147952.jpg"><img src="photos/thumbs/PXL_20261105_010147952.jpg" loading="lazy" alt="Style A bearing flat guide close-up"></a><figcaption>PXL_20261105_010147952: style A, bearing flat guide; oil bottle.</figcaption></figure>
+    <figure><a href="photos/thumbs/PXL_20261105_010158073.jpg"><img src="photos/thumbs/PXL_20261105_010158073.jpg" loading="lazy" alt="Style A bearing flat from the end"></a><figcaption>PXL_20261105_010158073: style A from the end, top screw with spacer.</figcaption></figure>
+    <figure><a href="photos/thumbs/PXL_20261105_010220167.jpg"><img src="photos/thumbs/PXL_20261105_010220167.jpg" loading="lazy" alt="Style A extended"></a><figcaption>PXL_20261105_010220167: style A, extended.</figcaption></figure>
+    <figure><a href="photos/thumbs/PXL_20261105_015019797.MP.jpg"><img src="photos/thumbs/PXL_20261105_015019797.MP.jpg" loading="lazy" alt="Style B side view with square guides"></a><figcaption>PXL_20261105_015019797.MP: style B, side view, square guides.</figcaption></figure>
+    <figure><a href="photos/thumbs/PXL_20261105_015029829.jpg"><img src="photos/thumbs/PXL_20261105_015029829.jpg" loading="lazy" alt="Style B extended"></a><figcaption>PXL_20261105_015029829: style B, extended.</figcaption></figure>
+    <figure><a href="photos/thumbs/PXL_20261105_015122531.jpg"><img src="photos/thumbs/PXL_20261105_015122531.jpg" loading="lazy" alt="Style B guide close-up from above"></a><figcaption>PXL_20261105_015122531: style B, guide from above.</figcaption></figure>
+    <figure><a href="photos/thumbs/PXL_20261105_015127226.jpg"><img src="photos/thumbs/PXL_20261105_015127226.jpg" loading="lazy" alt="Style B low angle along the channel"></a><figcaption>PXL_20261105_015127226: style B, low angle.</figcaption></figure>
+    <figure><a href="photos/thumbs/PXL_20261105_015137703.jpg"><img src="photos/thumbs/PXL_20261105_015137703.jpg" loading="lazy" alt="Both styles side by side"></a><figcaption>PXL_20261105_015137703: both styles side by side.</figcaption></figure>
+  </div>
+  <p>Clips (Drive folder only): PXL_20261105_010158921.TS.mp4, style A sliding (3 s). PXL_20261105_015050850.mp4, style B sliding (7 s). PXL_20261105_015103452.mp4, slide held upright and falling under gravity (3 s).</p>
+
+  <h2 id="questions">Open questions</h2>
+  <ol class="questions">
+    <li>Channel lengths. Not in the video. One channel in PXL_20261105_015019797 counts to 35 holes, but that is a rough photo count. The other channels were not counted. Pick lengths for your own robot.</li>
+    <li>Style B orientation. The photos do not clearly show which channel the guides bolt to, or which way each channel faces. Test-fit with real parts before you build a full stage.</li>
+    <li>Exact name of the black square guide in style B. It looks like a square plastic plate with a hex nut pocket. He only calls it a piece "from the claw bot, hero bot kit" <span class="src"><a href="https://www.youtube.com/watch?v=mkzAkOmhDP8&amp;t=109s">(video 1:49)</a></span>. Check against the kit parts list.</li>
+    <li>Spacer thickness on the style A bearing flat screw. Not stated. Not clear in the photos.</li>
+    <li>What the cross braces are. They look like long round standoffs or shafts with black ends <span class="src">(photo PXL_20261105_010139250)</span>. Not confirmed.</li>
+    <li>Screw size and length. Assumed standard 8-32. Not checked.</li>
+    <li>Motor, cartridge, pulley or sprocket size, string type and length, gear ratio. Not given. Only "Kevlar" is mentioned <span class="src"><a href="https://www.youtube.com/watch?v=mkzAkOmhDP8&amp;t=417s">(video 6:57)</a></span>.</li>
+    <li>Rubber bands. Not mentioned and not shown.</li>
+    <li>Where on each stage the string ties off for cascade. Not shown.</li>
+    <li>Number of stages for the Override robot. The prototypes are 2 stages. He says you can add as many as you want <span class="src"><a href="https://www.youtube.com/watch?v=mkzAkOmhDP8&amp;t=47s">(video 0:47)</a></span>.</li>
+    <li>The video says more photos are on his site (description link site.roboticscoaching.com/elevator). It sits behind an email signup. We did not open it. It may have the rigging photos.</li>
+    <li>The video mentions hard stops "up there" and "down here" <span class="src"><a href="https://www.youtube.com/watch?v=mkzAkOmhDP8&amp;t=39s">(video 0:39)</a></span> but the photos only clearly show the bearing flat stop. Where the second stop goes is not clear.</li>
+  </ol>
+</main>
+<footer>Notes by team 18884G. Designs and photos © Joseph973. Not affiliated with Joseph973 or VEX Robotics.</footer>
+</body>
+</html>

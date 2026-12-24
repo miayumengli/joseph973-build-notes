@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ratcheting Claw: Build Notes (Joseph973, VEX Override)</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="site"><nav>
+  <a href="../index.html">Home</a>
+  <a href="index.html" aria-current="page">Ratcheting claw</a>
+  <a href="../cascade/index.html">Cascade elevator</a>
+  <a href="../intake/index.html">Intake</a>
+  <a href="../dr4b/index.html">DR4B</a>
+</nav></header>
+<main>
+
+<h1>Ratcheting Claw</h1>
+<p class="subtitle">One motor spins the wheels to grab, and opens the claw when it runs backward.</p>
+
+<div class="credit">
+  <p>Video: <a href="https://www.youtube.com/watch?v=mbBB18LPQ2Y">RATCHETING CLAW Explanation - By Joseph973 | VEX Override</a> (3:03, posted 2026-10-16)</p>
+  <p>Photos: <a href="https://drive.google.com/drive/folders/1NRfsEBwDPu3PkT5ZEpUilkiwnT1Oh-4_">Google Drive folder</a> (full-size originals). This page uses smaller copies.</p>
+  <p>Design, video and photos by <strong>Joseph973</strong>.</p>
+  <p>Source tags: <span class="src">(video m:ss)</span> means he says it at that time; click it to jump there. <span class="src">(photo Pn)</span> means you can see it in that photo. <span class="src est">estimated from photo</span> means we measured or counted it off a photo. Check those numbers before you build.</p>
+</div>
+
+<nav class="toc" aria-label="Contents"><strong>Contents</strong>
+<ol>
+  <li><a href="#sources">About the sources</a></li>
+  <li><a href="#what">What it does</a></li>
+  <li><a href="#ratchet">How the ratchet works</a></li>
+  <li><a href="#parts">Parts list</a></li>
+  <li><a href="#steps">Build steps</a></li>
+  <li><a href="#tips">Tuning and failure tips</a></li>
+  <li><a href="#other">Other ways to build it</a></li>
+  <li><a href="#photos">Photo index</a></li>
+  <li><a href="#questions">Open questions</a></li>
+</ol></nav>
+
+<h2 id="sources">About the sources</h2>
+<p>The video has no build steps and no part numbers. Its captions are auto-generated and read like a machine translation (for example “ratchet pliers”, “engine”, “unzip”). Times come from those captions, so treat the wording as rough. We also checked frames from the video itself against the photos.</p>
+<p>Most numbers here are estimates from the photos. Check them against a real build. See <a href="#questions">Open questions</a> at the end.</p>
+
+<h2 id="what">What it does</h2>
+<p>The claw has two arms. Each arm has a vertical shaft with flex wheels on it. One motor does two jobs:</p>
+<ul>
+  <li><strong>Forward:</strong> the wheels on both arms spin inward and pull the game element in, like an intake <span class="src"><a href="https://www.youtube.com/watch?v=mbBB18LPQ2Y&amp;t=23s">(video 0:23–0:29)</a></span>.</li>
+  <li><strong>Backward:</strong> a small ratchet on each wheel shaft locks. The wheels can't spin, so the chain swings the whole arm outward. The claw opens <span class="src"><a href="https://www.youtube.com/watch?v=mbBB18LPQ2Y&amp;t=31s">(video 0:31–0:51)</a></span>.</li>
+</ul>
+<p>A rubber band pulls the arms closed again <span class="src"><a href="https://www.youtube.com/watch?v=mbBB18LPQ2Y&amp;t=91s">(video 1:31–1:38)</a></span>.</p>
+<div class="figs"><figure><a href="photos/thumbs/PXL_20261015_204332621.jpg"><img src="photos/thumbs/PXL_20261015_204332621.jpg" loading="lazy" alt="Front view, claw closed. Two wheel stacks. Ratchet gears and pawls at the bottom."></a><figcaption>P1: Front view, claw closed. Two wheel stacks. Ratchet gears and pawls at the bottom.</figcaption></figure><figure><a href="photos/thumbs/PXL_20261015_204359289.jpg"><img src="photos/thumbs/PXL_20261015_204359289.jpg" loading="lazy" alt="Claw pushed open by hand. Both arms swung out. Rubber band bundle across the arms."></a><figcaption>P6: Claw pushed open by hand. Both arms swung out. Rubber band bundle across the arms.</figcaption></figure></div>
+
+<h2 id="ratchet">How the ratchet works</h2>
+<ol>
+  <li>The motor turns one of two gears that mesh with each other. Because they mesh, the two arms always move at the same time, in opposite directions <span class="src"><a href="https://www.youtube.com/watch?v=mbBB18LPQ2Y&amp;t=72s">(video 1:12–1:18)</a></span> <span class="src">(photo <a href="#P2">P2</a>)</span>.</li>
+  <li>Each gear shares a pivot axle with a sprocket. A chain runs from that sprocket out to a sprocket on the wheel shaft at the end of the arm <span class="src"><a href="https://www.youtube.com/watch?v=mbBB18LPQ2Y&amp;t=78s">(video 1:18–1:21)</a></span> <span class="src">(photos <a href="#P2">P2</a>, <a href="#P7">P7</a>)</span>.</li>
+  <li>Each arm swings on that same pivot axle <span class="src est">estimated from photo, <a href="#P6">P6</a></span>.</li>
+  <li>Each wheel shaft has a small gear at its lower end. A metal pawl on the arm rests on it. A rubber band holds the pawl against the gear <span class="src"><a href="https://www.youtube.com/watch?v=mbBB18LPQ2Y&amp;t=82s">(video 1:22–1:29)</a></span> <span class="src">(photos <a href="#P1">P1</a>, <a href="#P8">P8</a>)</span>.</li>
+  <li>Forward: the pawl clicks over the gear teeth. The wheels spin freely <span class="src"><a href="https://www.youtube.com/watch?v=mbBB18LPQ2Y&amp;t=40s">(video 0:40–0:41)</a></span>.</li>
+  <li>Backward: the pawl catches a tooth. Now the wheel shaft is locked to the arm. The chain pull has nowhere to go except to swing the arm, so the claw opens <span class="src"><a href="https://www.youtube.com/watch?v=mbBB18LPQ2Y&amp;t=42s">(video 0:42–0:45)</a></span>.</li>
+</ol>
+
+<h2 id="parts">Parts list</h2>
+<p>Counts are for the whole claw (two arms). Most sizes are estimates.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Part</th><th>Size</th><th>Count</th><th>Source</th></tr></thead>
+<tbody>
+<tr><td>V5 smart motor</td><td>11W body (estimated); cartridge unknown</td><td>1</td><td><span class="src">(photos <a href="#P2">P2</a>, <a href="#P4">P4</a>)</span></td></tr>
+<tr><td>Large gear, 3D printed</td><td>same size on both sides, roughly 36–48 teeth</td><td>2</td><td><span class="src">(photos <a href="#P2">P2</a>, <a href="#P6">P6</a>)</span>; tooth count <span class="src est">estimated from photo</span></td></tr>
+<tr><td>Sprocket at pivot (looks printed)</td><td>unknown teeth</td><td>2</td><td><span class="src">(photos <a href="#P2">P2</a>, <a href="#P7">P7</a>)</span></td></tr>
+<tr><td>Sprocket on wheel shaft (looks printed)</td><td>about the same size as the pivot sprocket</td><td>2</td><td><span class="src est">estimated from photo, <a href="#P1">P1</a>, <a href="#P7">P7</a></span></td></tr>
+<tr><td>Plastic roller chain loop</td><td>VEX chain, 6P or 8P not confirmed</td><td>2</td><td><span class="src">(photos <a href="#P1">P1</a>, <a href="#P7">P7</a>)</span></td></tr>
+<tr><td>Flex wheel, 6-spoke</td><td>2.5 or 3 in (measured about 2.75 in)</td><td>6 (3 per arm)</td><td><span class="src"><a href="https://www.youtube.com/watch?v=mbBB18LPQ2Y&amp;t=115s">(video 1:55)</a></span> (three levels); size <span class="src est">estimated from photo, <a href="#P7">P7</a></span></td></tr>
+<tr><td>Flex wheel inserts / hubs (look printed)</td><td>to fit the shaft</td><td>6</td><td><span class="src">(photos <a href="#P1">P1</a>, <a href="#P5">P5</a>)</span></td></tr>
+<tr><td>Small ratchet gear</td><td>about 12 teeth</td><td>2 (one per wheel shaft)</td><td><span class="src">(photos <a href="#P1">P1</a>, <a href="#P8">P8</a>, <a href="#P9">P9</a>)</span>; teeth <span class="src est">estimated from photo</span></td></tr>
+<tr><td>Pawl: small bent metal tab</td><td>cut from a plate or bar, end bent down</td><td>2</td><td><span class="src">(photos <a href="#P1">P1</a>, <a href="#P8">P8</a>)</span></td></tr>
+<tr><td>Metal shaft for each wheel stack</td><td>looks like thin square shaft; long, about 5–6 in</td><td>2</td><td><span class="src est">estimated from photo, <a href="#P1">P1</a></span></td></tr>
+<tr><td>Pivot shafts</td><td>short</td><td>2</td><td><span class="src">(photo <a href="#P2">P2</a>)</span></td></tr>
+<tr><td>Spacers along the wheel shaft (look printed)</td><td>long</td><td>several</td><td><span class="src">(photo <a href="#P1">P1</a>)</span></td></tr>
+<tr><td>Shaft collars</td><td>standard</td><td>at least 2 (top of each wheel shaft)</td><td><span class="src">(photos <a href="#P1">P1</a>, <a href="#P3">P3</a>)</span></td></tr>
+<tr><td>Arm plates / C-channel pieces</td><td>about 5–7 holes pivot to wheel shaft</td><td>2 arms</td><td><span class="src est">estimated from photo, <a href="#P6">P6</a>, <a href="#P7">P7</a></span></td></tr>
+<tr><td>Bearing flats, screws, nyloc nuts, keps nuts</td><td>standard</td><td>many</td><td><span class="src">(photos <a href="#P2">P2</a>, <a href="#P6">P6</a>)</span></td></tr>
+<tr><td>Standoffs</td><td>short and medium</td><td>several</td><td><span class="src">(photos <a href="#P6">P6</a>, <a href="#P9">P9</a>)</span></td></tr>
+<tr><td>Flat bar, bent in the middle (mounting / base)</td><td>about 10+ holes</td><td>1–2</td><td><span class="src">(photos <a href="#P2">P2</a>, <a href="#P6">P6</a>)</span>; hole count <span class="src est">estimated from photo</span></td></tr>
+<tr><td>Rubber bands, small</td><td>for pawls</td><td>2 or more</td><td><span class="src"><a href="https://www.youtube.com/watch?v=mbBB18LPQ2Y&amp;t=87s">(video 1:27–1:29)</a></span> <span class="src">(photo <a href="#P8">P8</a>)</span></td></tr>
+<tr><td>Rubber bands, for closing</td><td>wrapped around the back of the motor</td><td>several</td><td><span class="src"><a href="https://www.youtube.com/watch?v=mbBB18LPQ2Y&amp;t=91s">(video 1:31–1:38)</a></span> <span class="src">(photos <a href="#P2">P2</a>, <a href="#P6">P6</a>, <a href="#P7">P7</a>)</span></td></tr>
+<tr><td>Zip ties, large</td><td>used as stoppers</td><td>2 or more</td><td><span class="src"><a href="https://www.youtube.com/watch?v=mbBB18LPQ2Y&amp;t=101s">(video 1:41)</a></span>; <span class="src">(photo <a href="#P9">P9</a>)</span> (looks like)</td></tr>
+<tr><td>Zip ties, small</td><td>hold bands in place</td><td>many</td><td><span class="src">(photos <a href="#P8">P8</a>, <a href="#P9">P9</a>)</span></td></tr>
+</tbody></table></div>
+
+<h2 id="steps">Build steps</h2>
+<p>These steps are worked out from the photos. The video does not give an order.</p>
+
+<div class="step" id="step-1">
+<h3>1. Base and gears</h3>
+<ol>
+  <li>Build a short base from C-channel or angle. It holds the two pivot axles side by side <span class="src">(photos <a href="#P2">P2</a>, <a href="#P6">P6</a>)</span>.</li>
+  <li>Put one large gear on each pivot axle. Set the spacing so the two gears mesh <span class="src">(photo <a href="#P2">P2</a>)</span>.</li>
+  <li>Spin one gear by hand. The other should turn the opposite way with no binding.</li>
+  <li>Add the bent flat bar across the back. The middle has a vertical standoff <span class="src">(photo <a href="#P6">P6</a>)</span>. This looks like the mount to the robot. Check how your robot will hold it.</li>
+</ol>
+<div class="figs"><figure><a href="photos/thumbs/PXL_20261015_204336356.jpg"><img src="photos/thumbs/PXL_20261015_204336356.jpg" loading="lazy" alt="Back view. Motor on top, two meshed gears, two pivot sprockets, bent mounting bar."></a><figcaption>P2: Back view. Motor on top, two meshed gears, two pivot sprockets, bent mounting bar.</figcaption></figure><figure><a href="photos/thumbs/PXL_20261015_204359289.jpg"><img src="photos/thumbs/PXL_20261015_204359289.jpg" loading="lazy" alt="Claw pushed open by hand. Both arms swung out. Rubber band bundle across the arms."></a><figcaption>P6: Claw pushed open by hand. Both arms swung out. Rubber band bundle across the arms.</figcaption></figure></div>
+</div>
+
+<div class="step" id="step-2">
+<h3>2. Motor</h3>
+<ol>
+  <li>Mount the motor on top of the base, above the two gears <span class="src">(photos <a href="#P2">P2</a>, <a href="#P3">P3</a>, <a href="#P7">P7</a>)</span>. He says the motor turns the two gears <span class="src"><a href="https://www.youtube.com/watch?v=mbBB18LPQ2Y&amp;t=73s">(video 1:13–1:15)</a></span>. The photos and video don't show how its shaft connects. The simplest guess is that it drives one of the two pivot axles directly.</li>
+  <li>In the photos the motor is also held by rubber bands wrapped around its body <span class="src">(photos <a href="#P2">P2</a>, <a href="#P4">P4</a>)</span>. These are the closing bands from <a href="#step-7">step 7</a>, not just motor mounts.</li>
+  <li>Plug in the cable. The port faces outward in photo <a href="#P4">P4</a>.</li>
+</ol>
+<div class="figs"><figure><a href="photos/thumbs/PXL_20261015_204339069.jpg"><img src="photos/thumbs/PXL_20261015_204339069.jpg" loading="lazy" alt="Three-quarter view from one side. Motor, chain, gears."></a><figcaption>P3: Three-quarter view from one side. Motor, chain, gears.</figcaption></figure><figure><a href="photos/thumbs/PXL_20261015_204343258.jpg"><img src="photos/thumbs/PXL_20261015_204343258.jpg" loading="lazy" alt="Three-quarter view from the other side. Motor port, motor marked “10L”."></a><figcaption>P4: Three-quarter view from the other side. Motor port, motor marked “10L”.</figcaption></figure></div>
+</div>
+
+<div class="step" id="step-3">
+<h3>3. Pivot sprockets</h3>
+<ol>
+  <li>Stack one sprocket on each pivot axle, right above the gear <span class="src">(photo <a href="#P2">P2</a>)</span>.</li>
+  <li>The gear and sprocket must turn together. Lock them to the axle.</li>
+</ol>
+<div class="figs"><figure><a href="photos/thumbs/PXL_20261015_204336356.jpg"><img src="photos/thumbs/PXL_20261015_204336356.jpg" loading="lazy" alt="Back view. Motor on top, two meshed gears, two pivot sprockets, bent mounting bar."></a><figcaption>P2: Back view. Motor on top, two meshed gears, two pivot sprockets, bent mounting bar.</figcaption></figure></div>
+</div>
+
+<div class="step" id="step-4">
+<h3>4. Arms</h3>
+<ol>
+  <li>Build two arms from plate or C-channel with bearings at both ends <span class="src">(photos <a href="#P7">P7</a>, <a href="#P8">P8</a>)</span>.</li>
+  <li>One end goes on the pivot axle. The arm must swing freely on it. It should not be locked to the axle <span class="src est">estimated from photo, <a href="#P6">P6</a></span>.</li>
+  <li>The other end holds the wheel shaft. Pivot to wheel shaft is about 5–7 holes (2.5–3.5 in) <span class="src est">estimated from photo, <a href="#P6">P6</a>, <a href="#P7">P7</a></span>. The two photos disagree.</li>
+  <li>Mirror the second arm.</li>
+</ol>
+<div class="figs"><figure><a href="photos/thumbs/PXL_20261015_204407990.jpg"><img src="photos/thumbs/PXL_20261015_204407990.jpg" loading="lazy" alt="Top-down, claw closed. Both chains, arm plates, rubber bands."></a><figcaption>P7: Top-down, claw closed. Both chains, arm plates, rubber bands.</figcaption></figure><figure><a href="photos/thumbs/PXL_20261015_204359289.jpg"><img src="photos/thumbs/PXL_20261015_204359289.jpg" loading="lazy" alt="Claw pushed open by hand. Both arms swung out. Rubber band bundle across the arms."></a><figcaption>P6: Claw pushed open by hand. Both arms swung out. Rubber band bundle across the arms.</figcaption></figure></div>
+</div>
+
+<div class="step" id="step-5">
+<h3>5. Wheel stacks and chain</h3>
+<p>Do this for each arm.</p>
+<ol>
+  <li>Slide the wheel shaft through the arm's outer bearing.</li>
+  <li>From the bottom up, the stack in photo <a href="#P1">P1</a> is: bottom flex wheel, small ratchet gear, arm plate, sprocket, middle flex wheel, long spacer, top flex wheel, shaft collar <span class="src">(photos <a href="#P1">P1</a>, <a href="#P3">P3</a>, <a href="#P5">P5</a>)</span>.</li>
+  <li>Wheels sit at three heights <span class="src"><a href="https://www.youtube.com/watch?v=mbBB18LPQ2Y&amp;t=115s">(video 1:55)</a></span>. Set the heights to match where your game element is widest or easiest to grip <span class="src"><a href="https://www.youtube.com/watch?v=mbBB18LPQ2Y&amp;t=117s">(video 1:57–2:02)</a></span>. The video shows it holding a game element at <span class="src"><a href="https://www.youtube.com/watch?v=mbBB18LPQ2Y&amp;t=120s">(video 2:00–2:06)</a></span>.</li>
+  <li>Wrap a chain from the pivot sprocket to the wheel sprocket <span class="src">(photos <a href="#P1">P1</a>, <a href="#P7">P7</a>)</span>. Tension it so it doesn't skip when the arm swings.</li>
+</ol>
+<div class="figs"><figure><a href="photos/thumbs/PXL_20261015_204332621.jpg"><img src="photos/thumbs/PXL_20261015_204332621.jpg" loading="lazy" alt="Front view, claw closed. Two wheel stacks. Ratchet gears and pawls at the bottom."></a><figcaption>P1: Front view, claw closed. Two wheel stacks. Ratchet gears and pawls at the bottom.</figcaption></figure><figure><a href="photos/thumbs/PXL_20261015_204350867.jpg"><img src="photos/thumbs/PXL_20261015_204350867.jpg" loading="lazy" alt="Top-down with the claw on its side. Three wheels per shaft, ratchet gears, motor."></a><figcaption>P5: Top-down with the claw on its side. Three wheels per shaft, ratchet gears, motor.</figcaption></figure></div>
+</div>
+
+<div class="step" id="step-6">
+<h3>6. Ratchet pawls</h3>
+<p>Do this for each arm.</p>
+<ol>
+  <li>Make a small pawl from a piece of metal plate. Bend one end down so it can sit on the gear teeth <span class="src">(photos <a href="#P1">P1</a>, <a href="#P8">P8</a>)</span>.</li>
+  <li>Mount it on a screw near the ratchet gear so it can rock. Photo <a href="#P8">P8</a> shows a round spacer under it.</li>
+  <li>Hook a small rubber band so it pulls the pawl onto the gear <span class="src"><a href="https://www.youtube.com/watch?v=mbBB18LPQ2Y&amp;t=85s">(video 1:25–1:29)</a></span> <span class="src">(photo <a href="#P8">P8</a>)</span>.</li>
+  <li>Test by hand. Spin the wheel shaft one way: it should click. Spin it the other way: it should lock.</li>
+  <li>Which way locks matters. When the motor runs “open”, both pawls must lock. When it runs “intake”, both must click. Mirror the pawls left and right.</li>
+</ol>
+<div class="figs"><figure><a href="photos/thumbs/PXL_20261015_204411880.jpg"><img src="photos/thumbs/PXL_20261015_204411880.jpg" loading="lazy" alt="Close-up of one arm: pawl, ratchet gear, band, pivot gear."></a><figcaption>P8: Close-up of one arm: pawl, ratchet gear, band, pivot gear.</figcaption></figure><figure><a href="photos/thumbs/PXL_20261015_204332621.jpg"><img src="photos/thumbs/PXL_20261015_204332621.jpg" loading="lazy" alt="Front view, claw closed. Two wheel stacks. Ratchet gears and pawls at the bottom."></a><figcaption>P1: Front view, claw closed. Two wheel stacks. Ratchet gears and pawls at the bottom.</figcaption></figure></div>
+</div>
+
+<div class="step" id="step-7">
+<h3>7. Closing bands and stoppers</h3>
+<ol>
+  <li>Run rubber bands across both arms so they pull the arms together. Joseph973 wrapped them around the back of the motor <span class="src"><a href="https://www.youtube.com/watch?v=mbBB18LPQ2Y&amp;t=93s">(video 1:33–1:38)</a></span> <span class="src">(photos <a href="#P6">P6</a>, <a href="#P7">P7</a>)</span>.</li>
+  <li>Add large zip ties as stoppers so the arms can't close all the way <span class="src"><a href="https://www.youtube.com/watch?v=mbBB18LPQ2Y&amp;t=101s">(video 1:41–1:47)</a></span> <span class="src">(photo <a href="#P9">P9</a>)</span>.</li>
+  <li>Adjust the stoppers so the closed gap is a bit smaller than the game element. The claw should still squeeze tight <span class="src"><a href="https://www.youtube.com/watch?v=mbBB18LPQ2Y&amp;t=107s">(video 1:47–1:54)</a></span>.</li>
+  <li>Small zip ties keep the bands from sliding off <span class="src">(photos <a href="#P8">P8</a>, <a href="#P9">P9</a>)</span>.</li>
+</ol>
+<div class="figs"><figure><a href="photos/thumbs/PXL_20261015_204418450.jpg"><img src="photos/thumbs/PXL_20261015_204418450.jpg" loading="lazy" alt="Close-up of the other side: ratchet gear, standoff, large zip ties (these look like the stoppers)."></a><figcaption>P9: Close-up of the other side: ratchet gear, standoff, large zip ties (these look like the stoppers).</figcaption></figure><figure><a href="photos/thumbs/PXL_20261015_204407990.jpg"><img src="photos/thumbs/PXL_20261015_204407990.jpg" loading="lazy" alt="Top-down, claw closed. Both chains, arm plates, rubber bands."></a><figcaption>P7: Top-down, claw closed. Both chains, arm plates, rubber bands.</figcaption></figure></div>
+</div>
+
+<div class="step" id="step-8">
+<h3>8. Test</h3>
+<ol>
+  <li>Run the motor forward. Both wheel stacks should spin inward. The arms should stay closed.</li>
+  <li>Run it backward. Both pawls should lock and both arms should swing open together.</li>
+  <li>Stop the motor. The bands should pull the arms closed.</li>
+</ol>
+</div>
+
+<h2 id="tips">Tuning and failure tips</h2>
+<div class="warn"><p><strong>Stoppers.</strong> If the arms close all the way, the claw has trouble grabbing. Leave a gap, but keep it tight <span class="src"><a href="https://www.youtube.com/watch?v=mbBB18LPQ2Y&amp;t=103s">(video 1:43–1:54)</a></span>.</p></div>
+<div class="note"><p><strong>Wheel height.</strong> Put the three wheel levels where they grip the game element best <span class="src"><a href="https://www.youtube.com/watch?v=mbBB18LPQ2Y&amp;t=116s">(video 1:56–2:02)</a></span>.</p></div>
+<div class="note"><p><strong>Speed.</strong> The caption here reads “if I rev my 200 rpm, it's faster” <span class="src"><a href="https://www.youtube.com/watch?v=mbBB18LPQ2Y&amp;t=160s">(video 2:40–2:44)</a></span>. It's garbled. It may mean his build runs at 200 rpm, or that switching to 200 rpm would make it faster.</p></div>
+<div class="note"><p><strong>Size.</strong> He calls it bulky because it needs a lot of flex wheels <span class="src"><a href="https://www.youtube.com/watch?v=mbBB18LPQ2Y&amp;t=154s">(video 2:34–2:38)</a></span>.</p></div>
+<div class="warn"><p><strong>Pawl band.</strong> The pawl is held only by a rubber band <span class="src"><a href="https://www.youtube.com/watch?v=mbBB18LPQ2Y&amp;t=87s">(video 1:27)</a></span>. If the claw won't open, check that the band is still pulling the pawl onto the gear.</p></div>
+<div class="warn"><p><strong>Pawl direction.</strong> If one arm opens and the other spins, that pawl is backward. Flip it.</p></div>
+
+<h2 id="other">Other ways to build it</h2>
+<p>From <span class="src"><a href="https://www.youtube.com/watch?v=mbBB18LPQ2Y&amp;t=130s">(video 2:10–2:33)</a></span>:</p>
+<ul>
+  <li>Replace each chain with a gear train along the arm. The caption says “second gear and third gear down” <span class="src"><a href="https://www.youtube.com/watch?v=mbBB18LPQ2Y&amp;t=136s">(video 2:16–2:18)</a></span>, which sounds like pivot gear, middle gear, wheel gear. Put the ratchet on one of those gears.</li>
+  <li>Or put the ratchet on the gears at the back.</li>
+  <li>He says the gear-train version may be more compact.</li>
+</ul>
+
+<h2 id="photos">Photo index</h2>
+<p>Click a photo for a larger copy. Full-size originals are in the <a href="https://drive.google.com/drive/folders/1NRfsEBwDPu3PkT5ZEpUilkiwnT1Oh-4_">Google Drive folder</a>.</p>
+<div class="figs"><figure id="P1"><a href="photos/thumbs/PXL_20261015_204332621.jpg"><img src="photos/thumbs/PXL_20261015_204332621.jpg" loading="lazy" alt="Front view, claw closed. Two wheel stacks. Ratchet gears and pawls at the bottom."></a><figcaption>P1: Front view, claw closed. Two wheel stacks. Ratchet gears and pawls at the bottom.</figcaption></figure>
+<figure id="P2"><a href="photos/thumbs/PXL_20261015_204336356.jpg"><img src="photos/thumbs/PXL_20261015_204336356.jpg" loading="lazy" alt="Back view. Motor on top, two meshed gears, two pivot sprockets, bent mounting bar."></a><figcaption>P2: Back view. Motor on top, two meshed gears, two pivot sprockets, bent mounting bar.</figcaption></figure>
+<figure id="P3"><a href="photos/thumbs/PXL_20261015_204339069.jpg"><img src="photos/thumbs/PXL_20261015_204339069.jpg" loading="lazy" alt="Three-quarter view from one side. Motor, chain, gears."></a><figcaption>P3: Three-quarter view from one side. Motor, chain, gears.</figcaption></figure>
+<figure id="P4"><a href="photos/thumbs/PXL_20261015_204343258.jpg"><img src="photos/thumbs/PXL_20261015_204343258.jpg" loading="lazy" alt="Three-quarter view from the other side. Motor port, motor marked “10L”."></a><figcaption>P4: Three-quarter view from the other side. Motor port, motor marked “10L”.</figcaption></figure>
+<figure id="P5"><a href="photos/thumbs/PXL_20261015_204350867.jpg"><img src="photos/thumbs/PXL_20261015_204350867.jpg" loading="lazy" alt="Top-down with the claw on its side. Three wheels per shaft, ratchet gears, motor."></a><figcaption>P5: Top-down with the claw on its side. Three wheels per shaft, ratchet gears, motor.</figcaption></figure>
+<figure id="P6"><a href="photos/thumbs/PXL_20261015_204359289.jpg"><img src="photos/thumbs/PXL_20261015_204359289.jpg" loading="lazy" alt="Claw pushed open by hand. Both arms swung out. Rubber band bundle across the arms."></a><figcaption>P6: Claw pushed open by hand. Both arms swung out. Rubber band bundle across the arms.</figcaption></figure>
+<figure id="P7"><a href="photos/thumbs/PXL_20261015_204407990.jpg"><img src="photos/thumbs/PXL_20261015_204407990.jpg" loading="lazy" alt="Top-down, claw closed. Both chains, arm plates, rubber bands."></a><figcaption>P7: Top-down, claw closed. Both chains, arm plates, rubber bands.</figcaption></figure>
+<figure id="P8"><a href="photos/thumbs/PXL_20261015_204411880.jpg"><img src="photos/thumbs/PXL_20261015_204411880.jpg" loading="lazy" alt="Close-up of one arm: pawl, ratchet gear, band, pivot gear."></a><figcaption>P8: Close-up of one arm: pawl, ratchet gear, band, pivot gear.</figcaption></figure>
+<figure id="P9"><a href="photos/thumbs/PXL_20261015_204418450.jpg"><img src="photos/thumbs/PXL_20261015_204418450.jpg" loading="lazy" alt="Close-up of the other side: ratchet gear, standoff, large zip ties (these look like the stoppers)."></a><figcaption>P9: Close-up of the other side: ratchet gear, standoff, large zip ties (these look like the stoppers).</figcaption></figure>
+</div>
+
+<h2 id="questions">Open questions</h2>
+<ol class="questions">
+  <li><strong>Motor cartridge.</strong> Not shown. The motor is marked “10L” <span class="src">(photo <a href="#P4">P4</a>)</span>. It is unclear if that means anything. The 200 rpm line <span class="src"><a href="https://www.youtube.com/watch?v=mbBB18LPQ2Y&amp;t=160s">(video 2:40)</a></span> is garbled and could go either way.</li>
+  <li><strong>Motor size.</strong> Looks like an 11W motor. Its width is about 2.1 in next to the wheels, which fits an 11W <span class="src est">estimated from photo, <a href="#P7">P7</a></span>. Not confirmed.</li>
+  <li><strong>Gear tooth counts.</strong> The two large gears look the same size. Two counts from photos <a href="#P2">P2</a> and <a href="#P6">P6</a> gave about 36 and about 48, so the real number is unknown. They look 3D printed, so they may not match a stock VEX gear.</li>
+  <li><strong>Sprocket teeth.</strong> Not readable in the photos. Both sprockets look about the same size.</li>
+  <li><strong>Chain type.</strong> 6P or 8P not confirmed.</li>
+  <li><strong>Ratchet gear.</strong> About 12 teeth. Its shape suggests it may be printed. Not confirmed.</li>
+  <li><strong>Pawl.</strong> The exact part, length, and pivot point are not clear. It looks like a cut and bent metal tab.</li>
+  <li><strong>Motor coupling.</strong> Not visible in the photos or the video. It may go straight into one pivot axle or drive through another gear.</li>
+  <li><strong>Arm build.</strong> Hole counts and exact channel/plate sizes are not readable. Pivot-to-shaft measured 2.5 in in one photo and 3.4 in in another.</li>
+  <li><strong>Wheel size and durometer.</strong> Measured 2.3–3.2 in across three photos. The best one (<a href="#P7">P7</a>, wheel and flat bar at the same depth) gave 2.75 in. So it is a 2.5 or 3 in flex wheel. Durometer unknown.</li>
+  <li><strong>Shaft type.</strong> The wheel shafts look like thin square shaft with printed spacers and inserts <span class="src">(photo <a href="#P1">P1</a>)</span>. Not confirmed.</li>
+  <li><strong>Number and size of closing bands.</strong> Several bands are visible, but the count and size are not clear.</li>
+  <li><strong>Mounting.</strong> How the claw attaches to the robot is not shown. The bent flat bar with a standoff may be the mount.</li>
+  <li><strong>Joseph973's own write-up.</strong> The video links to site.roboticscoaching.com/ratcheting-claw for photos and details <span class="src"><a href="https://www.youtube.com/watch?v=mbBB18LPQ2Y&amp;t=65s">(video 1:05–1:09)</a></span>. We did not use it; it needs an email signup.</li>
+</ol>
+
+</main>
+<footer>Notes by team 18884G. Designs and photos © Joseph973. Not affiliated with Joseph973 or VEX Robotics.</footer>
+</body>
+</html>

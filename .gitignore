@@ -1,0 +1,11 @@
+# Publish only the HTML pages, style.css and the web-size photos in */photos/thumbs/.
+# Full photos and clips are ~460 MB (too big for GitHub) and transcripts are Joseph973's words.
+*/photos/*
+!*/photos/thumbs/
+*/_src/
+*transcript*
+*.vtt
+*.srt
+*.mp4
+# ...except the small 480 px web clips the DR4B page plays
+!*/photos/thumbs/clips/*.mp4

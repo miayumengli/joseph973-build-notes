@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Joseph973 Override Intake: Build Notes</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="site"><nav>
+  <a href="../index.html">Home</a>
+  <a href="../claw/index.html">Ratcheting claw</a>
+  <a href="../cascade/index.html">Cascade elevator</a>
+  <a href="index.html" aria-current="page">Intake</a>
+  <a href="../dr4b/index.html">DR4B</a>
+</nav></header>
+<main>
+  <h1>Joseph973 Override Intake</h1>
+  <p class="subtitle">Build notes for a flex wheel intake that picks up pins and cups without jamming. Draft, 2026-12-24, for team 18884G.</p>
+
+  <div class="credit">
+    <p>Video: <a href="https://www.youtube.com/watch?v=ckjUo5vu9CU">INTAKE Explanation - By Joseph973 | VEX Override</a> (4:41, posted 2026-08-31).</p>
+    <p>Photos: <a href="https://drive.google.com/drive/folders/1829IbCZ0hj4SmVvCuBDIY9jPioimxsnO">Joseph973's Drive folder</a>. This is the same photo set his site gives out after the email signup. Full-size photos and the video clips are there.</p>
+    <p>Design, video and photos by <strong>Joseph973</strong>.</p>
+    <p>Source tags: <span class="src">(video m:ss)</span> means he says it at that time (click to jump there). <span class="src">(photo NAME)</span> means you can see it in that photo; NAME is the end of the file name, so 175051354 is PXL_20260811_175051354. <span class="src est">estimated from photo</span> means we measured or counted it off a photo. Check those numbers on the real parts.</p>
+  </div>
+
+  <nav class="toc" aria-label="Contents">
+    <strong>Contents</strong>
+    <ol>
+      <li><a href="#what">What the intake does</a></li>
+      <li><a href="#layout">How it is laid out</a></li>
+      <li><a href="#parts">Parts list</a></li>
+      <li><a href="#steps">Build steps</a></li>
+      <li><a href="#numbers">Key numbers</a></li>
+      <li><a href="#tips">Tuning and failure tips</a></li>
+      <li><a href="#photos">Photo index</a></li>
+      <li><a href="#other-photos">Other photos from the Drive folder</a></li>
+      <li><a href="#questions">Open questions</a></li>
+    </ol>
+  </nav>
+
+  <p>The Drive folder holds the whole robot, not just the intake. Only about 14 of the 65 photos show the intake. The photo index at the end lists them.</p>
+
+  <h2 id="what">What the intake does</h2>
+  <p>It picks up both Override game pieces off the floor: pins and cups <span class="src"><a href="https://www.youtube.com/watch?v=ckjUo5vu9CU&amp;t=33s">(video 0:33–0:49)</a></span>. Pins are easy. Cups are hard to pick up without a jam <span class="src"><a href="https://www.youtube.com/watch?v=ckjUo5vu9CU&amp;t=41s">(video 0:41–0:49)</a></span>. He says it almost never jams <span class="src"><a href="https://www.youtube.com/watch?v=ckjUo5vu9CU&amp;t=161s">(video 2:41)</a></span> <span class="src"><a href="https://www.youtube.com/watch?v=ckjUo5vu9CU&amp;t=260s">(video 4:20)</a></span>.</p>
+  <p>The idea is a fast counter roller low at the front, soft flex wheels above it, and a fast top roller that grabs the top of a cup. Foam pads on the floor make one side of a cup grip more than the other. That makes the cup tip one way and go in <span class="src"><a href="https://www.youtube.com/watch?v=ckjUo5vu9CU&amp;t=73s">(video 1:13–2:13)</a></span>.</p>
+  <div class="figs">
+    <figure><a href="photos/thumbs/clip_174744544_pin_in.jpg"><img src="photos/thumbs/clip_174744544_pin_in.jpg" loading="lazy" alt="Pin being pulled into the front of the intake"></a><figcaption>Frame from Joseph973's clip PXL_20260811_174744544: a pin going into the intake.</figcaption></figure>
+    <figure><a href="photos/thumbs/clip_174744544_pin_up.jpg"><img src="photos/thumbs/clip_174744544_pin_up.jpg" loading="lazy" alt="Pin held up in the claw after the intake picked it up"></a><figcaption>Same clip, a few seconds later: the pin has been passed up to the claw.</figcaption></figure>
+  </div>
+
+  <h2 id="layout">How it is laid out (front to back)</h2>
+  <ol>
+    <li><strong>Counter roller.</strong> A shaft right at the front, close to the floor. The shaft runs all the way across <span class="src"><a href="https://www.youtube.com/watch?v=ckjUo5vu9CU&amp;t=16s">(video 0:16)</a></span>. It carries 12 loose omni wheel rollers, starting at the sprocket end. The last part of the shaft at the far end is bare <span class="src"><a href="photos/thumbs/PXL_20260811_175057757.jpg">(photo 175057757)</a></span> <span class="src"><a href="photos/thumbs/PXL_20260811_174733258.jpg">(photo 174733258)</a></span>. It spins fast <span class="src"><a href="https://www.youtube.com/watch?v=ckjUo5vu9CU&amp;t=245s">(video 4:05)</a></span>.</li>
+    <li><strong>Front flex wheel roller.</strong> A shaft just above and behind the counter roller with 5 flex wheels <span class="src"><a href="photos/thumbs/PXL_20260811_175045040.jpg">(photo 175045040)</a></span> <span class="src"><a href="photos/thumbs/PXL_20260811_175051354.jpg">(photo 175051354)</a></span>. Most are "half cut" flex wheels. One is a full flex wheel with a lot cut out of it so it is very soft <span class="src"><a href="https://www.youtube.com/watch?v=ckjUo5vu9CU&amp;t=16s">(video 0:16–0:24)</a></span>.</li>
+    <li><strong>Funnels.</strong> A curved polycarbonate sheet on each side. They bend in toward the middle and guide pieces into the rollers. They are a bit flexible <span class="src"><a href="https://www.youtube.com/watch?v=ckjUo5vu9CU&amp;t=144s">(video 2:24–2:32)</a></span> <span class="src"><a href="photos/thumbs/PXL_20260811_175051354.jpg">(photo 175051354)</a></span> <span class="src"><a href="photos/thumbs/PXL_20260811_175057757.jpg">(photo 175057757)</a></span>.</li>
+    <li><strong>Floor plate and foam pads.</strong> A polycarbonate floor sits behind the counter roller. Two foam pads are stuck on it at uneven spots <span class="src"><a href="https://www.youtube.com/watch?v=ckjUo5vu9CU&amp;t=83s">(video 1:23)</a></span> <span class="src"><a href="https://www.youtube.com/watch?v=ckjUo5vu9CU&amp;t=98s">(video 1:38)</a></span> <span class="src"><a href="photos/thumbs/PXL_20260811_175051354.jpg">(photo 175051354)</a></span>.</li>
+    <li><strong>Top roller.</strong> A second shaft higher up and further back, with 2 wheels, one near each end <span class="src"><a href="photos/thumbs/PXL_20260811_175045040.jpg">(photo 175045040)</a></span>. It grabs the top of a cup. It is geared to spin fast <span class="src"><a href="https://www.youtube.com/watch?v=ckjUo5vu9CU&amp;t=104s">(video 1:44–1:54)</a></span>. He added it after cups kept getting stuck and spinning <span class="src"><a href="https://www.youtube.com/watch?v=ckjUo5vu9CU&amp;t=90s">(video 1:30–1:38)</a></span>. He shows this roller on screen at <a class="src" href="https://www.youtube.com/watch?v=ckjUo5vu9CU&amp;t=93s">1:33</a> and touches it at <a class="src" href="https://www.youtube.com/watch?v=ckjUo5vu9CU&amp;t=109s">1:49</a>.</li>
+    <li><strong>Front frame.</strong> A C-channel across the front with two angled C-channel braces. It holds the front flex wheel shaft <span class="src"><a href="photos/thumbs/PXL_20260811_175045040.jpg">(photo 175045040)</a></span>. In two photos he lifts this frame by hand, so the front roller seems to float up and down <span class="src"><a href="photos/thumbs/PXL_20260811_175051354.jpg">(photo 175051354)</a></span> <span class="src"><a href="photos/thumbs/PXL_20260811_175057757.jpg">(photo 175057757)</a></span>.</li>
+    <li><strong>Drive.</strong> A gear pair on one side, then chains to the rollers <span class="src"><a href="https://www.youtube.com/watch?v=ckjUo5vu9CU&amp;t=218s">(video 3:38–4:05)</a></span> <span class="src"><a href="photos/thumbs/PXL_20260811_175041337.jpg">(photo 175041337)</a></span> <span class="src"><a href="photos/thumbs/PXL_20260811_175128967.jpg">(photo 175128967)</a></span>.</li>
+  </ol>
+
+  <h2 id="parts">Parts list</h2>
+  <p>Counts come from the photos unless a time is given. Sizes we could not confirm are marked.</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th>Part</th><th>Size</th><th>Count</th><th>Source</th></tr></thead>
+    <tbody>
+      <tr><td>Omni wheel rollers (taken off omni wheels), slid onto one shaft</td><td>same as omni wheel rollers; which omni size not known</td><td>12</td><td><span class="src"><a href="photos/thumbs/PXL_20260811_175057757.jpg">(photo 175057757)</a></span> counted</td></tr>
+      <tr><td>Shaft for counter roller</td><td>spans the intake width</td><td>1</td><td><span class="src"><a href="photos/thumbs/PXL_20260811_174733258.jpg">(photo 174733258)</a></span></td></tr>
+      <tr><td>Flex wheels, cut to half width</td><td>about 2 to 2.5 in. diameter <span class="src est">estimated from photo</span>; durometer not known</td><td>about 4</td><td><span class="src"><a href="https://www.youtube.com/watch?v=ckjUo5vu9CU&amp;t=16s">(video 0:16)</a></span> <span class="src"><a href="photos/thumbs/PXL_20260811_175045040.jpg">(photo 175045040)</a></span></td></tr>
+      <tr><td>Flex wheel, full width, with material cut out</td><td>same diameter as the others <span class="src est">estimated from photo</span></td><td>1</td><td><span class="src"><a href="https://www.youtube.com/watch?v=ckjUo5vu9CU&amp;t=20s">(video 0:20–0:24)</a></span></td></tr>
+      <tr><td>Flex wheels on top roller</td><td>about 2 to 2.5 in. <span class="src est">estimated from photo</span>; width and durometer not known</td><td>2</td><td><span class="src"><a href="photos/thumbs/PXL_20260811_175045040.jpg">(photo 175045040)</a></span></td></tr>
+      <tr><td>Shafts for front flex roller and top roller</td><td>spans the intake width</td><td>2</td><td><span class="src"><a href="photos/thumbs/PXL_20260811_175045040.jpg">(photo 175045040)</a></span></td></tr>
+      <tr><td>Gear, large</td><td>60T <span class="src est">estimated from photo</span></td><td>1</td><td><span class="src"><a href="photos/thumbs/PXL_20260811_175041337.jpg">(photo 175041337)</a></span> <span class="src"><a href="https://www.youtube.com/watch?v=ckjUo5vu9CU&amp;t=220s">(video 3:40)</a></span></td></tr>
+      <tr><td>Gear, small</td><td>36T <span class="src est">estimated from photo</span></td><td>1</td><td><span class="src"><a href="photos/thumbs/PXL_20260811_175041337.jpg">(photo 175041337)</a></span> <span class="src"><a href="https://www.youtube.com/watch?v=ckjUo5vu9CU&amp;t=220s">(video 3:40)</a></span></td></tr>
+      <tr><td>Chain and sprockets</td><td>sizes not confirmed</td><td>several runs, on both sides</td><td><span class="src"><a href="photos/thumbs/PXL_20260811_175045040.jpg">(photo 175045040)</a></span> <span class="src"><a href="photos/thumbs/PXL_20260811_175057757.jpg">(photo 175057757)</a></span></td></tr>
+      <tr><td>U-channel piece over the C-channel to support a shaft</td><td>short; length not known</td><td>1</td><td><span class="src"><a href="https://www.youtube.com/watch?v=ckjUo5vu9CU&amp;t=227s">(video 3:47–3:56)</a></span></td></tr>
+      <tr><td>Polycarbonate sheet, curved, for funnels</td><td>not measured</td><td>2</td><td><span class="src"><a href="photos/thumbs/PXL_20260811_175051354.jpg">(photo 175051354)</a></span></td></tr>
+      <tr><td>Polycarbonate sheet for floor</td><td>not measured</td><td>1</td><td><span class="src"><a href="photos/thumbs/PXL_20260811_175051354.jpg">(photo 175051354)</a></span></td></tr>
+      <tr><td>Foam pads</td><td>about 1 in. wide <span class="src est">estimated from photo</span>; thickness not known</td><td>2</td><td><span class="src"><a href="https://www.youtube.com/watch?v=ckjUo5vu9CU&amp;t=83s">(video 1:23)</a></span> <span class="src"><a href="photos/thumbs/PXL_20260811_175051354.jpg">(photo 175051354)</a></span></td></tr>
+      <tr><td>C-channel for front frame, plus 2 angled braces</td><td>lengths not counted</td><td>3</td><td><span class="src"><a href="photos/thumbs/PXL_20260811_175045040.jpg">(photo 175045040)</a></span></td></tr>
+      <tr><td>Motor</td><td>V5 motor; cartridge not confirmed</td><td>1 or more, not confirmed</td><td><span class="src"><a href="https://www.youtube.com/watch?v=ckjUo5vu9CU&amp;t=104s">(video 1:44)</a></span> <span class="src"><a href="https://www.youtube.com/watch?v=ckjUo5vu9CU&amp;t=218s">(video 3:38)</a></span> say "200 RPM"</td></tr>
+      <tr><td>Bearings, collars, spacers, screws, nuts</td><td>standard</td><td>as needed</td><td><span class="src"><a href="photos/thumbs/PXL_20260811_175045040.jpg">(photo 175045040)</a></span></td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2 id="steps">Build steps</h2>
+  <p>These steps follow the robot from front to back. He did not give a build order, so this is our order. It assumes the drivetrain frame is already built.</p>
+
+  <div class="step" id="step-1">
+    <h3>1. Build the counter roller</h3>
+    <p>Slide 12 omni wheel rollers onto one shaft, packed tight against each other <span class="src"><a href="photos/thumbs/PXL_20260811_175057757.jpg">(photo 175057757)</a></span>. Add a sprocket on one end for the chain. The rollers start right next to the sprocket. The last part of the shaft at the other end has no rollers <span class="src"><a href="photos/thumbs/PXL_20260811_175057757.jpg">(photo 175057757)</a></span> <span class="src"><a href="photos/thumbs/PXL_20260811_174733258.jpg">(photo 174733258)</a></span>.</p>
+    <p>Mount it at the very front, as low as you can without dragging on the tiles <span class="src"><a href="photos/thumbs/PXL_20260811_174733258.jpg">(photo 174733258)</a></span> <span class="src"><a href="photos/thumbs/PXL_20260811_175057757.jpg">(photo 175057757)</a></span>.</p>
+    <div class="figs">
+      <figure><a href="photos/thumbs/PXL_20260811_175057757.jpg"><img src="photos/thumbs/PXL_20260811_175057757.jpg" loading="lazy" alt="Low front view of the counter roller with the front frame lifted by hand"></a><figcaption>175057757: low front view with the frame lifted. Easiest photo for counting the 12 rollers.</figcaption></figure>
+      <figure><a href="photos/thumbs/PXL_20260811_174733258.jpg"><img src="photos/thumbs/PXL_20260811_174733258.jpg" loading="lazy" alt="Low front view of the intake with the counter roller just above the floor"></a><figcaption>174733258: frame down. Shows how close the counter roller sits to the floor.</figcaption></figure>
+      <figure><a href="photos/thumbs/PXL_20260811_175034702.jpg"><img src="photos/thumbs/PXL_20260811_175034702.jpg" loading="lazy" alt="Robot tipped on its side showing the counter roller and flex wheel shaft"></a><figcaption>175034702: robot on its side. Both front shafts and their sprockets, end on.</figcaption></figure>
+    </div>
+  </div>
+
+  <div class="step" id="step-2">
+    <h3>2. Make the flex wheels</h3>
+    <p>Cut flex wheels to about half width <span class="src"><a href="https://www.youtube.com/watch?v=ckjUo5vu9CU&amp;t=16s">(video 0:16)</a></span>. Take one full flex wheel and cut material out of it so it squishes a lot <span class="src"><a href="https://www.youtube.com/watch?v=ckjUo5vu9CU&amp;t=20s">(video 0:20–0:24)</a></span>. He wants them "super super squishy" <span class="src"><a href="https://www.youtube.com/watch?v=ckjUo5vu9CU&amp;t=24s">(video 0:24)</a></span>.</p>
+    <div class="figs">
+      <figure><a href="photos/thumbs/PXL_20260811_175051354.jpg"><img src="photos/thumbs/PXL_20260811_175051354.jpg" loading="lazy" alt="Front flex wheel roller with five flex wheels"></a><figcaption>175051354: the 5 flex wheels on the front roller.</figcaption></figure>
+    </div>
+  </div>
+
+  <div class="step" id="step-3">
+    <h3>3. Build the front frame</h3>
+    <p>Put a C-channel across the front. Add two C-channel braces at an angle from the ends of the cross piece back to the side rails <span class="src"><a href="photos/thumbs/PXL_20260811_175045040.jpg">(photo 175045040)</a></span>.</p>
+    <div class="figs">
+      <figure><a href="photos/thumbs/PXL_20260811_175045040.jpg"><img src="photos/thumbs/PXL_20260811_175045040.jpg" loading="lazy" alt="Top view of the intake front frame with two angled braces"></a><figcaption>175045040: top view. Front C-channel, the two angled braces, the flex wheel roller and the top roller.</figcaption></figure>
+    </div>
+  </div>
+
+  <div class="step" id="step-4">
+    <h3>4. Mount the front flex wheel roller</h3>
+    <p>Put the 5 flex wheels on one shaft with spacers between them <span class="src"><a href="photos/thumbs/PXL_20260811_175045040.jpg">(photo 175045040)</a></span>. Mount the shaft in the front frame, just above and behind the counter roller. Add a sprocket on the end for the chain <span class="src"><a href="photos/thumbs/PXL_20260811_175051354.jpg">(photo 175051354)</a></span>.</p>
+    <p>Check that the frame can lift up and come back down, like in the photos <span class="src"><a href="photos/thumbs/PXL_20260811_175051354.jpg">(photo 175051354)</a></span> <span class="src"><a href="photos/thumbs/PXL_20260811_175057757.jpg">(photo 175057757)</a></span>.</p>
+    <div class="figs">
+      <figure><a href="photos/thumbs/PXL_20260811_175051354.jpg"><img src="photos/thumbs/PXL_20260811_175051354.jpg" loading="lazy" alt="Front of the intake with the front frame lifted by hand"></a><figcaption>175051354: frame lifted by hand. Counter roller, flex wheels, funnels and both foam pads.</figcaption></figure>
+      <figure><a href="photos/thumbs/PXL_20260811_175047893.jpg"><img src="photos/thumbs/PXL_20260811_175047893.jpg" loading="lazy" alt="Front view of the intake from slightly above"></a><figcaption>175047893: same area from a bit higher, frame down.</figcaption></figure>
+    </div>
+  </div>
+
+  <div class="step" id="step-5">
+    <h3>5. Add the floor plate</h3>
+    <p>Fit a polycarbonate plate behind the counter roller so pieces slide up and back on it <span class="src"><a href="photos/thumbs/PXL_20260811_175051354.jpg">(photo 175051354)</a></span>.</p>
+  </div>
+
+  <div class="step" id="step-6">
+    <h3>6. Stick on the foam pads</h3>
+    <p>Put two foam pads on the floor plate, near the front, at uneven spots. Seen from the front, one is left of center and the other is right of center. They are not mirror images of each other <span class="src"><a href="photos/thumbs/PXL_20260811_175051354.jpg">(photo 175051354)</a></span> <span class="src"><a href="photos/thumbs/PXL_20260811_174733258.jpg">(photo 174733258)</a></span>.</p>
+    <p>He says to put them in random places so the cup gets uneven grip <span class="src"><a href="https://www.youtube.com/watch?v=ckjUo5vu9CU&amp;t=83s">(video 1:23)</a></span>. The cup touches the foam right there <span class="src"><a href="https://www.youtube.com/watch?v=ckjUo5vu9CU&amp;t=98s">(video 1:38)</a></span>. In the video you can see a cup sitting on a pad at <a class="src" href="https://www.youtube.com/watch?v=ckjUo5vu9CU&amp;t=106s">1:46</a>.</p>
+    <div class="figs">
+      <figure><a href="photos/thumbs/PXL_20260811_175051354.jpg"><img src="photos/thumbs/PXL_20260811_175051354.jpg" loading="lazy" alt="Two foam pads on the polycarbonate floor plate"></a><figcaption>175051354: the two foam pads on the floor plate, behind the counter roller.</figcaption></figure>
+    </div>
+  </div>
+
+  <div class="step" id="step-7">
+    <h3>7. Add the funnels</h3>
+    <p>Bend a polycarbonate sheet into a curve for each side. Bolt the outer front end to a screw or standoff that sticks out past the front corner. Let the curve run in toward the flex wheels <span class="src"><a href="photos/thumbs/PXL_20260811_175051354.jpg">(photo 175051354)</a></span> <span class="src"><a href="photos/thumbs/PXL_20260811_175057757.jpg">(photo 175057757)</a></span>. Keep them a little flexible <span class="src"><a href="https://www.youtube.com/watch?v=ckjUo5vu9CU&amp;t=152s">(video 2:32)</a></span>.</p>
+    <div class="figs">
+      <figure><a href="photos/thumbs/PXL_20260811_175057757.jpg"><img src="photos/thumbs/PXL_20260811_175057757.jpg" loading="lazy" alt="Curved polycarbonate funnels on both sides of the intake"></a><figcaption>175057757: both curved funnels and their front mounting screws.</figcaption></figure>
+    </div>
+  </div>
+
+  <div class="step" id="step-8">
+    <h3>8. Build the top roller</h3>
+    <p>Put 2 wheels on a shaft, one near each end <span class="src"><a href="photos/thumbs/PXL_20260811_175045040.jpg">(photo 175045040)</a></span>. Mount it higher and further back than the front flex roller, where it can catch the top of a cup <span class="src"><a href="https://www.youtube.com/watch?v=ckjUo5vu9CU&amp;t=104s">(video 1:44)</a></span>.</p>
+    <div class="figs">
+      <figure><a href="photos/thumbs/PXL_20260811_175045040.jpg"><img src="photos/thumbs/PXL_20260811_175045040.jpg" loading="lazy" alt="Top roller with two wheels behind the front flex wheel roller"></a><figcaption>175045040: the top roller is the shaft with 2 wheels behind the front roller.</figcaption></figure>
+      <figure><a href="photos/thumbs/PXL_20260811_175123355.jpg"><img src="photos/thumbs/PXL_20260811_175123355.jpg" loading="lazy" alt="Three-quarter view of the intake and its chains"></a><figcaption>175123355: three-quarter view of the whole intake.</figcaption></figure>
+    </div>
+  </div>
+
+  <div class="step" id="step-9">
+    <h3>9. Gear and chain it</h3>
+    <p>On one side there is a large gear driving a smaller one, about 60T to 36T <span class="src est">estimated from photo</span> <span class="src"><a href="photos/thumbs/PXL_20260811_175041337.jpg">(photo 175041337)</a></span>. He points at this pair and says it just makes it go faster <span class="src"><a href="https://www.youtube.com/watch?v=ckjUo5vu9CU&amp;t=220s">(video 3:40–3:47)</a></span>.</p>
+    <p>Run chains from there to the top roller, the front flex roller and the counter roller <span class="src"><a href="https://www.youtube.com/watch?v=ckjUo5vu9CU&amp;t=236s">(video 3:56–4:05)</a></span> <span class="src"><a href="photos/thumbs/PXL_20260811_175041337.jpg">(photo 175041337)</a></span> <span class="src"><a href="photos/thumbs/PXL_20260811_175128967.jpg">(photo 175128967)</a></span>.</p>
+    <div class="figs">
+      <figure><a href="photos/thumbs/PXL_20260811_175041337.jpg"><img src="photos/thumbs/PXL_20260811_175041337.jpg" loading="lazy" alt="Side of the intake with a large gear driving a smaller gear and chains"></a><figcaption>175041337: the gear pair, the chains and the front frame arm.</figcaption></figure>
+      <figure><a href="photos/thumbs/PXL_20260811_175128967.jpg"><img src="photos/thumbs/PXL_20260811_175128967.jpg" loading="lazy" alt="Gear pair and chain runs on the side of the intake"></a><figcaption>175128967: same side from another angle.</figcaption></figure>
+      <figure><a href="photos/thumbs/PXL_20260811_174729632.jpg"><img src="photos/thumbs/PXL_20260811_174729632.jpg" loading="lazy" alt="Three-quarter view of the gear side of the intake"></a><figcaption>174729632: same gear side from further away.</figcaption></figure>
+    </div>
+  </div>
+
+  <div class="step" id="step-10">
+    <h3>10. Brace the gear shaft</h3>
+    <p>He says he could not use a screw there because the shaft has to go to the other side <span class="src"><a href="https://www.youtube.com/watch?v=ckjUo5vu9CU&amp;t=227s">(video 3:47)</a></span>. (The caption reads "screwd", so the exact word is unclear.) So he put a short piece of U-channel over the C-channel to hold the shaft steady and keep the gears from skipping <span class="src"><a href="https://www.youtube.com/watch?v=ckjUo5vu9CU&amp;t=227s">(video 3:47–3:56)</a></span>.</p>
+    <div class="figs">
+      <figure><a href="photos/thumbs/PXL_20260811_175041337.jpg"><img src="photos/thumbs/PXL_20260811_175041337.jpg" loading="lazy" alt="Shaft beside the gear pair on the intake side"></a><figcaption>175041337: the shaft next to the gear pair.</figcaption></figure>
+    </div>
+  </div>
+
+  <div class="step" id="step-11">
+    <h3>11. Set the speeds</h3>
+    <p>Use these as targets:</p>
+    <ul>
+      <li>Base intake speed: 200 RPM <span class="src"><a href="https://www.youtube.com/watch?v=ckjUo5vu9CU&amp;t=104s">(video 1:44)</a></span> <span class="src"><a href="https://www.youtube.com/watch?v=ckjUo5vu9CU&amp;t=218s">(video 3:38)</a></span>.</li>
+      <li>Top roller: 400 RPM <span class="src"><a href="https://www.youtube.com/watch?v=ckjUo5vu9CU&amp;t=114s">(video 1:54)</a></span>.</li>
+      <li>Counter roller: "quite a bit faster" than the rest. He does not remember the number <span class="src"><a href="https://www.youtube.com/watch?v=ckjUo5vu9CU&amp;t=245s">(video 4:05)</a></span>.</li>
+    </ul>
+  </div>
+
+  <div class="step" id="step-12">
+    <h3>12. Test</h3>
+    <p>Feed pins and cups in every direction <span class="src"><a href="https://www.youtube.com/watch?v=ckjUo5vu9CU&amp;t=169s">(video 2:49–3:21)</a></span>. The clip PXL_20260811_174744544 in the <a href="https://drive.google.com/drive/folders/1829IbCZ0hj4SmVvCuBDIY9jPioimxsnO">Drive folder</a> shows what a good pin pickup looks like.</p>
+  </div>
+
+  <h2 id="numbers">Key numbers</h2>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th>Item</th><th>Value</th><th>Source</th></tr></thead>
+    <tbody>
+      <tr><td>Base intake speed</td><td>200 RPM</td><td><span class="src"><a href="https://www.youtube.com/watch?v=ckjUo5vu9CU&amp;t=104s">(video 1:44)</a></span> <span class="src"><a href="https://www.youtube.com/watch?v=ckjUo5vu9CU&amp;t=218s">(video 3:38)</a></span></td></tr>
+      <tr><td>Top roller speed</td><td>400 RPM</td><td><span class="src"><a href="https://www.youtube.com/watch?v=ckjUo5vu9CU&amp;t=114s">(video 1:54)</a></span></td></tr>
+      <tr><td>Counter roller speed</td><td>faster than 200 RPM; exact value not given</td><td><span class="src"><a href="https://www.youtube.com/watch?v=ckjUo5vu9CU&amp;t=245s">(video 4:05)</a></span></td></tr>
+      <tr><td>Gear pair on the side</td><td>about 60T to 36T, which is 1.67 times faster</td><td><span class="src est">estimated from photo</span> <span class="src"><a href="photos/thumbs/PXL_20260811_175041337.jpg">(photo 175041337)</a></span></td></tr>
+      <tr><td>Rollers on counter roller shaft</td><td>12</td><td><span class="src"><a href="photos/thumbs/PXL_20260811_175057757.jpg">(photo 175057757)</a></span> counted</td></tr>
+      <tr><td>Flex wheels on front roller</td><td>5</td><td><span class="src"><a href="photos/thumbs/PXL_20260811_175045040.jpg">(photo 175045040)</a></span></td></tr>
+      <tr><td>Wheels on top roller</td><td>2</td><td><span class="src"><a href="photos/thumbs/PXL_20260811_175045040.jpg">(photo 175045040)</a></span></td></tr>
+      <tr><td>Flex wheel diameter</td><td>about 2 to 2.5 in.</td><td><span class="src est">estimated from photo</span> <span class="src"><a href="photos/thumbs/PXL_20260811_175057757.jpg">(photo 175057757)</a></span>, using 0.5 in. hole spacing. The C-channel is closer to the camera, so the wheels may be a bit bigger than they look.</td></tr>
+      <tr><td>Foam pads</td><td>2</td><td><span class="src"><a href="photos/thumbs/PXL_20260811_175051354.jpg">(photo 175051354)</a></span></td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="note"><p>200 RPM through a 60T-to-36T pair gives about 333 RPM, not 400. So the 400 RPM top roller must also use a sprocket step-up somewhere. We could not see where.</p></div>
+
+  <h2 id="tips">Tuning and failure tips</h2>
+  <div class="warn"><p><strong>Cup spins in place.</strong> Before he added the top roller, cups would get stuck and just spin in circles <span class="src"><a href="https://www.youtube.com/watch?v=ckjUo5vu9CU&amp;t=90s">(video 1:30–1:38)</a></span>. He shows the top roller at <a class="src" href="https://www.youtube.com/watch?v=ckjUo5vu9CU&amp;t=93s">1:33</a> and <a class="src" href="https://www.youtube.com/watch?v=ckjUo5vu9CU&amp;t=109s">1:49</a>. The fix was the foam pads plus the fast top roller <span class="src"><a href="https://www.youtube.com/watch?v=ckjUo5vu9CU&amp;t=98s">(video 1:38–1:54)</a></span>.</p></div>
+  <div class="warn"><p><strong>Cup lying flat and square to the intake.</strong> It has to tip one way to go in. Uneven foam pads make it pick a side <span class="src"><a href="https://www.youtube.com/watch?v=ckjUo5vu9CU&amp;t=73s">(video 1:13–1:23)</a></span>.</p></div>
+  <div class="warn"><p><strong>Hardest direction.</strong> One cup direction is the hardest. Clean the counter roller and it gets better. His was dirty in the video and struggled a bit <span class="src"><a href="https://www.youtube.com/watch?v=ckjUo5vu9CU&amp;t=201s">(video 3:21–3:30)</a></span>.</p></div>
+  <div class="warn"><p><strong>Gears skipping.</strong> Support long shafts near the gears. He used a U-channel piece over the C-channel <span class="src"><a href="https://www.youtube.com/watch?v=ckjUo5vu9CU&amp;t=227s">(video 3:47–3:56)</a></span>.</p></div>
+  <div class="note"><p><strong>Speed.</strong> He found that slower intakes jam less this year because they have more power <span class="src"><a href="https://www.youtube.com/watch?v=ckjUo5vu9CU&amp;t=119s">(video 1:59)</a></span>. But the top roller and counter roller should be fast <span class="src"><a href="https://www.youtube.com/watch?v=ckjUo5vu9CU&amp;t=104s">(video 1:44)</a></span> <span class="src"><a href="https://www.youtube.com/watch?v=ckjUo5vu9CU&amp;t=245s">(video 4:05)</a></span>.</p></div>
+  <div class="note"><p><strong>Soft wheels.</strong> Keep the flex wheels very soft. Cut material out if needed <span class="src"><a href="https://www.youtube.com/watch?v=ckjUo5vu9CU&amp;t=20s">(video 0:20–0:24)</a></span>.</p></div>
+  <div class="note"><p><strong>Flex wheels across the whole shaft?</strong> He thinks that would probably work too but saw no need <span class="src"><a href="https://www.youtube.com/watch?v=ckjUo5vu9CU&amp;t=137s">(video 2:17)</a></span>.</p></div>
+
+  <h2 id="photos">Photo index</h2>
+  <p>Intake photos only. Click a photo to open it larger. Full-size files are in the <a href="https://drive.google.com/drive/folders/1829IbCZ0hj4SmVvCuBDIY9jPioimxsnO">Drive folder</a>. The other photos there show the drivetrain, lift and claw.</p>
+  <div class="figs">
+    <figure><a href="photos/thumbs/PXL_20260811_175051354.jpg"><img src="photos/thumbs/PXL_20260811_175051354.jpg" loading="lazy" alt="Front of the intake with the front frame lifted"></a><figcaption>175051354: front view, frame lifted. Counter roller, 5 flex wheels, funnels, both foam pads. Best overall view.</figcaption></figure>
+    <figure><a href="photos/thumbs/PXL_20260811_175057757.jpg"><img src="photos/thumbs/PXL_20260811_175057757.jpg" loading="lazy" alt="Low front view of the counter roller"></a><figcaption>175057757: low front view, frame lifted. Easiest photo for counting the 12 rollers.</figcaption></figure>
+    <figure><a href="photos/thumbs/PXL_20260811_174733258.jpg"><img src="photos/thumbs/PXL_20260811_174733258.jpg" loading="lazy" alt="Low front view of the intake, frame down"></a><figcaption>174733258: low front view, frame down. Counter roller height off the floor.</figcaption></figure>
+    <figure><a href="photos/thumbs/PXL_20260811_175045040.jpg"><img src="photos/thumbs/PXL_20260811_175045040.jpg" loading="lazy" alt="Top view of the intake"></a><figcaption>175045040: top view. Front frame and braces, 5 flex wheels, top roller with 2 wheels, chains.</figcaption></figure>
+    <figure><a href="photos/thumbs/PXL_20260811_175047893.jpg"><img src="photos/thumbs/PXL_20260811_175047893.jpg" loading="lazy" alt="Front view of the intake from slightly above"></a><figcaption>175047893: front view from a bit higher.</figcaption></figure>
+    <figure><a href="photos/thumbs/PXL_20260811_175041337.jpg"><img src="photos/thumbs/PXL_20260811_175041337.jpg" loading="lazy" alt="Gear pair and chains on the side of the intake"></a><figcaption>175041337: side drive. Gear pair, chains, front frame arm.</figcaption></figure>
+    <figure><a href="photos/thumbs/PXL_20260811_175128967.jpg"><img src="photos/thumbs/PXL_20260811_175128967.jpg" loading="lazy" alt="Gear pair and chain runs from another angle"></a><figcaption>175128967: same side from another angle.</figcaption></figure>
+    <figure><a href="photos/thumbs/PXL_20260811_175123355.jpg"><img src="photos/thumbs/PXL_20260811_175123355.jpg" loading="lazy" alt="Three-quarter view of the intake"></a><figcaption>175123355: three-quarter view of the whole intake.</figcaption></figure>
+    <figure><a href="photos/thumbs/PXL_20260811_174729632.jpg"><img src="photos/thumbs/PXL_20260811_174729632.jpg" loading="lazy" alt="Gear side of the intake from further away"></a><figcaption>174729632: three-quarter view of the same gear side, from further away.</figcaption></figure>
+    <figure><a href="photos/thumbs/PXL_20260811_175034702.jpg"><img src="photos/thumbs/PXL_20260811_175034702.jpg" loading="lazy" alt="Robot on its side showing the front shafts"></a><figcaption>175034702: robot on its side. Both front shafts and their sprockets, end on.</figcaption></figure>
+    <figure><a href="photos/thumbs/PXL_20260811_175007125.jpg"><img src="photos/thumbs/PXL_20260811_175007125.jpg" loading="lazy" alt="Robot tipped over showing the front shafts end on"></a><figcaption>175007125: robot tipped over. The two front shafts show end on at the right edge.</figcaption></figure>
+    <figure><a href="photos/thumbs/PXL_20260811_175105084.jpg"><img src="photos/thumbs/PXL_20260811_175105084.jpg" loading="lazy" alt="Wider view of the robot"></a><figcaption>175105084: wider view. The intake is only a small part of the photo.</figcaption></figure>
+    <figure><a href="photos/thumbs/PXL_20260811_175117876.jpg"><img src="photos/thumbs/PXL_20260811_175117876.jpg" loading="lazy" alt="Wider view of the robot from above"></a><figcaption>175117876: wider view. The intake is only a small part of the photo.</figcaption></figure>
+    <figure><a href="photos/thumbs/PXL_20260811_175135354.jpg"><img src="photos/thumbs/PXL_20260811_175135354.jpg" loading="lazy" alt="Wider view of the robot from the side"></a><figcaption>175135354: wider view. The intake is only a small part of the photo.</figcaption></figure>
+  </div>
+
+  <h2 id="other-photos">Other photos from the Drive folder</h2>
+<p>These photos are in the same Drive folder but don't show the intake. They're here so reviewers can see the whole robot. We didn't use them for the steps above.</p>
+<h3>Earlier drivetrain, June (14)</h3>
+<div class="figs">
+  <figure><a href="photos/thumbs/PXL_20260606_153309032.jpg"><img src="photos/thumbs/PXL_20260606_153309032.jpg" loading="lazy" alt="Earlier drivetrain from June, not the intake"></a><figcaption>153309032 · Earlier drivetrain from June, not the intake</figcaption></figure>
+  <figure><a href="photos/thumbs/PXL_20260606_153317323.jpg"><img src="photos/thumbs/PXL_20260606_153317323.jpg" loading="lazy" alt="Earlier drivetrain from June, not the intake"></a><figcaption>153317323 · Earlier drivetrain from June, not the intake</figcaption></figure>
+  <figure><a href="photos/thumbs/PXL_20260606_153328970.jpg"><img src="photos/thumbs/PXL_20260606_153328970.jpg" loading="lazy" alt="Earlier drivetrain from June, not the intake"></a><figcaption>153328970 · Earlier drivetrain from June, not the intake</figcaption></figure>
+  <figure><a href="photos/thumbs/PXL_20260606_153336515.jpg"><img src="photos/thumbs/PXL_20260606_153336515.jpg" loading="lazy" alt="Earlier drivetrain from June, not the intake"></a><figcaption>153336515 · Earlier drivetrain from June, not the intake</figcaption></figure>
+  <figure><a href="photos/thumbs/PXL_20260606_153346596.jpg"><img src="photos/thumbs/PXL_20260606_153346596.jpg" loading="lazy" alt="Earlier drivetrain from June, not the intake"></a><figcaption>153346596 · Earlier drivetrain from June, not the intake</figcaption></figure>
+  <figure><a href="photos/thumbs/PXL_20260606_153408655.jpg"><img src="photos/thumbs/PXL_20260606_153408655.jpg" loading="lazy" alt="Earlier drivetrain from June, not the intake"></a><figcaption>153408655 · Earlier drivetrain from June, not the intake</figcaption></figure>
+  <figure><a href="photos/thumbs/PXL_20260606_153410048.jpg"><img src="photos/thumbs/PXL_20260606_153410048.jpg" loading="lazy" alt="Earlier drivetrain from June, not the intake"></a><figcaption>153410048 · Earlier drivetrain from June, not the intake</figcaption></figure>
+  <figure><a href="photos/thumbs/PXL_20260606_153412262.jpg"><img src="photos/thumbs/PXL_20260606_153412262.jpg" loading="lazy" alt="Earlier drivetrain from June, not the intake"></a><figcaption>153412262 · Earlier drivetrain from June, not the intake</figcaption></figure>
+  <figure><a href="photos/thumbs/PXL_20260606_153811995.jpg"><img src="photos/thumbs/PXL_20260606_153811995.jpg" loading="lazy" alt="Earlier drivetrain from June, not the intake"></a><figcaption>153811995 · Earlier drivetrain from June, not the intake</figcaption></figure>
+  <figure><a href="photos/thumbs/PXL_20260606_153818557.jpg"><img src="photos/thumbs/PXL_20260606_153818557.jpg" loading="lazy" alt="Earlier drivetrain from June, not the intake"></a><figcaption>153818557 · Earlier drivetrain from June, not the intake</figcaption></figure>
+  <figure><a href="photos/thumbs/PXL_20260606_153832930.jpg"><img src="photos/thumbs/PXL_20260606_153832930.jpg" loading="lazy" alt="Earlier drivetrain from June, not the intake"></a><figcaption>153832930 · Earlier drivetrain from June, not the intake</figcaption></figure>
+  <figure><a href="photos/thumbs/PXL_20260606_153839466.jpg"><img src="photos/thumbs/PXL_20260606_153839466.jpg" loading="lazy" alt="Earlier drivetrain from June, not the intake"></a><figcaption>153839466 · Earlier drivetrain from June, not the intake</figcaption></figure>
+  <figure><a href="photos/thumbs/PXL_20260606_153902702.jpg"><img src="photos/thumbs/PXL_20260606_153902702.jpg" loading="lazy" alt="Earlier drivetrain from June, not the intake"></a><figcaption>153902702 · Earlier drivetrain from June, not the intake</figcaption></figure>
+  <figure><a href="photos/thumbs/PXL_20260606_153912361.jpg"><img src="photos/thumbs/PXL_20260606_153912361.jpg" loading="lazy" alt="Earlier drivetrain from June, not the intake"></a><figcaption>153912361 · Earlier drivetrain from June, not the intake</figcaption></figure>
+</div>
+<h3>Rest of the robot, August (37)</h3>
+<div class="figs">
+  <figure><a href="photos/thumbs/PXL_20260811_174627595.jpg"><img src="photos/thumbs/PXL_20260811_174627595.jpg" loading="lazy" alt="Whole robot, lift, claw or drivetrain, not the intake"></a><figcaption>174627595 · Whole robot, lift, claw or drivetrain, not the intake</figcaption></figure>
+  <figure><a href="photos/thumbs/PXL_20260811_174632470.jpg"><img src="photos/thumbs/PXL_20260811_174632470.jpg" loading="lazy" alt="Whole robot, lift, claw or drivetrain, not the intake"></a><figcaption>174632470 · Whole robot, lift, claw or drivetrain, not the intake</figcaption></figure>
+  <figure><a href="photos/thumbs/PXL_20260811_174636586.jpg"><img src="photos/thumbs/PXL_20260811_174636586.jpg" loading="lazy" alt="Whole robot, lift, claw or drivetrain, not the intake"></a><figcaption>174636586 · Whole robot, lift, claw or drivetrain, not the intake</figcaption></figure>
+  <figure><a href="photos/thumbs/PXL_20260811_174642674.jpg"><img src="photos/thumbs/PXL_20260811_174642674.jpg" loading="lazy" alt="Whole robot, lift, claw or drivetrain, not the intake"></a><figcaption>174642674 · Whole robot, lift, claw or drivetrain, not the intake</figcaption></figure>
+  <figure><a href="photos/thumbs/PXL_20260811_174648952.jpg"><img src="photos/thumbs/PXL_20260811_174648952.jpg" loading="lazy" alt="Whole robot, lift, claw or drivetrain, not the intake"></a><figcaption>174648952 · Whole robot, lift, claw or drivetrain, not the intake</figcaption></figure>
+  <figure><a href="photos/thumbs/PXL_20260811_174654698.jpg"><img src="photos/thumbs/PXL_20260811_174654698.jpg" loading="lazy" alt="Whole robot, lift, claw or drivetrain, not the intake"></a><figcaption>174654698 · Whole robot, lift, claw or drivetrain, not the intake</figcaption></figure>
+  <figure><a href="photos/thumbs/PXL_20260811_174656845.jpg"><img src="photos/thumbs/PXL_20260811_174656845.jpg" loading="lazy" alt="Whole robot, lift, claw or drivetrain, not the intake"></a><figcaption>174656845 · Whole robot, lift, claw or drivetrain, not the intake</figcaption></figure>
+  <figure><a href="photos/thumbs/PXL_20260811_174659074.jpg"><img src="photos/thumbs/PXL_20260811_174659074.jpg" loading="lazy" alt="Whole robot, lift, claw or drivetrain, not the intake"></a><figcaption>174659074 · Whole robot, lift, claw or drivetrain, not the intake</figcaption></figure>
+  <figure><a href="photos/thumbs/PXL_20260811_174719211.jpg"><img src="photos/thumbs/PXL_20260811_174719211.jpg" loading="lazy" alt="Whole robot, lift, claw or drivetrain, not the intake"></a><figcaption>174719211 · Whole robot, lift, claw or drivetrain, not the intake</figcaption></figure>
+  <figure><a href="photos/thumbs/PXL_20260811_174725448.jpg"><img src="photos/thumbs/PXL_20260811_174725448.jpg" loading="lazy" alt="Whole robot, lift, claw or drivetrain, not the intake"></a><figcaption>174725448 · Whole robot, lift, claw or drivetrain, not the intake</figcaption></figure>
+  <figure><a href="photos/thumbs/PXL_20260811_174918749.jpg"><img src="photos/thumbs/PXL_20260811_174918749.jpg" loading="lazy" alt="Whole robot, lift, claw or drivetrain, not the intake"></a><figcaption>174918749 · Whole robot, lift, claw or drivetrain, not the intake</figcaption></figure>
+  <figure><a href="photos/thumbs/PXL_20260811_174933867.jpg"><img src="photos/thumbs/PXL_20260811_174933867.jpg" loading="lazy" alt="Whole robot, lift, claw or drivetrain, not the intake"></a><figcaption>174933867 · Whole robot, lift, claw or drivetrain, not the intake</figcaption></figure>
+  <figure><a href="photos/thumbs/PXL_20260811_174948635.jpg"><img src="photos/thumbs/PXL_20260811_174948635.jpg" loading="lazy" alt="Whole robot, lift, claw or drivetrain, not the intake"></a><figcaption>174948635 · Whole robot, lift, claw or drivetrain, not the intake</figcaption></figure>
+  <figure><a href="photos/thumbs/PXL_20260811_174957191.jpg"><img src="photos/thumbs/PXL_20260811_174957191.jpg" loading="lazy" alt="Whole robot, lift, claw or drivetrain, not the intake"></a><figcaption>174957191 · Whole robot, lift, claw or drivetrain, not the intake</figcaption></figure>
+  <figure><a href="photos/thumbs/PXL_20260811_174958770.jpg"><img src="photos/thumbs/PXL_20260811_174958770.jpg" loading="lazy" alt="Whole robot, lift, claw or drivetrain, not the intake"></a><figcaption>174958770 · Whole robot, lift, claw or drivetrain, not the intake</figcaption></figure>
+  <figure><a href="photos/thumbs/PXL_20260811_175000810.jpg"><img src="photos/thumbs/PXL_20260811_175000810.jpg" loading="lazy" alt="Whole robot, lift, claw or drivetrain, not the intake"></a><figcaption>175000810 · Whole robot, lift, claw or drivetrain, not the intake</figcaption></figure>
+  <figure><a href="photos/thumbs/PXL_20260811_175013578.jpg"><img src="photos/thumbs/PXL_20260811_175013578.jpg" loading="lazy" alt="Whole robot, lift, claw or drivetrain, not the intake"></a><figcaption>175013578 · Whole robot, lift, claw or drivetrain, not the intake</figcaption></figure>
+  <figure><a href="photos/thumbs/PXL_20260811_175016321.jpg"><img src="photos/thumbs/PXL_20260811_175016321.jpg" loading="lazy" alt="Whole robot, lift, claw or drivetrain, not the intake"></a><figcaption>175016321 · Whole robot, lift, claw or drivetrain, not the intake</figcaption></figure>
+  <figure><a href="photos/thumbs/PXL_20260811_175019724.jpg"><img src="photos/thumbs/PXL_20260811_175019724.jpg" loading="lazy" alt="Whole robot, lift, claw or drivetrain, not the intake"></a><figcaption>175019724 · Whole robot, lift, claw or drivetrain, not the intake</figcaption></figure>
+  <figure><a href="photos/thumbs/PXL_20260811_175021486.jpg"><img src="photos/thumbs/PXL_20260811_175021486.jpg" loading="lazy" alt="Whole robot, lift, claw or drivetrain, not the intake"></a><figcaption>175021486 · Whole robot, lift, claw or drivetrain, not the intake</figcaption></figure>
+  <figure><a href="photos/thumbs/PXL_20260811_175103294.jpg"><img src="photos/thumbs/PXL_20260811_175103294.jpg" loading="lazy" alt="Whole robot, lift, claw or drivetrain, not the intake"></a><figcaption>175103294 · Whole robot, lift, claw or drivetrain, not the intake</figcaption></figure>
+  <figure><a href="photos/thumbs/PXL_20260811_175143336.jpg"><img src="photos/thumbs/PXL_20260811_175143336.jpg" loading="lazy" alt="Whole robot, lift, claw or drivetrain, not the intake"></a><figcaption>175143336 · Whole robot, lift, claw or drivetrain, not the intake</figcaption></figure>
+  <figure><a href="photos/thumbs/PXL_20260811_175145893.jpg"><img src="photos/thumbs/PXL_20260811_175145893.jpg" loading="lazy" alt="Whole robot, lift, claw or drivetrain, not the intake"></a><figcaption>175145893 · Whole robot, lift, claw or drivetrain, not the intake</figcaption></figure>
+  <figure><a href="photos/thumbs/PXL_20260811_175149954.jpg"><img src="photos/thumbs/PXL_20260811_175149954.jpg" loading="lazy" alt="Whole robot, lift, claw or drivetrain, not the intake"></a><figcaption>175149954 · Whole robot, lift, claw or drivetrain, not the intake</figcaption></figure>
+  <figure><a href="photos/thumbs/PXL_20260812_215219960.jpg"><img src="photos/thumbs/PXL_20260812_215219960.jpg" loading="lazy" alt="Whole robot, lift, claw or drivetrain, not the intake"></a><figcaption>215219960 · Whole robot, lift, claw or drivetrain, not the intake</figcaption></figure>
+  <figure><a href="photos/thumbs/PXL_20260812_215221383.jpg"><img src="photos/thumbs/PXL_20260812_215221383.jpg" loading="lazy" alt="Whole robot, lift, claw or drivetrain, not the intake"></a><figcaption>215221383 · Whole robot, lift, claw or drivetrain, not the intake</figcaption></figure>
+  <figure><a href="photos/thumbs/PXL_20260812_215222553.jpg"><img src="photos/thumbs/PXL_20260812_215222553.jpg" loading="lazy" alt="Whole robot, lift, claw or drivetrain, not the intake"></a><figcaption>215222553 · Whole robot, lift, claw or drivetrain, not the intake</figcaption></figure>
+  <figure><a href="photos/thumbs/PXL_20260812_215223957.jpg"><img src="photos/thumbs/PXL_20260812_215223957.jpg" loading="lazy" alt="Whole robot, lift, claw or drivetrain, not the intake"></a><figcaption>215223957 · Whole robot, lift, claw or drivetrain, not the intake</figcaption></figure>
+  <figure><a href="photos/thumbs/PXL_20260812_215227294.jpg"><img src="photos/thumbs/PXL_20260812_215227294.jpg" loading="lazy" alt="Whole robot, lift, claw or drivetrain, not the intake"></a><figcaption>215227294 · Whole robot, lift, claw or drivetrain, not the intake</figcaption></figure>
+  <figure><a href="photos/thumbs/PXL_20260812_215236299.jpg"><img src="photos/thumbs/PXL_20260812_215236299.jpg" loading="lazy" alt="Whole robot, lift, claw or drivetrain, not the intake"></a><figcaption>215236299 · Whole robot, lift, claw or drivetrain, not the intake</figcaption></figure>
+  <figure><a href="photos/thumbs/PXL_20260812_215340989.jpg"><img src="photos/thumbs/PXL_20260812_215340989.jpg" loading="lazy" alt="Whole robot, lift, claw or drivetrain, not the intake"></a><figcaption>215340989 · Whole robot, lift, claw or drivetrain, not the intake</figcaption></figure>
+  <figure><a href="photos/thumbs/PXL_20260812_215344729.jpg"><img src="photos/thumbs/PXL_20260812_215344729.jpg" loading="lazy" alt="Whole robot, lift, claw or drivetrain, not the intake"></a><figcaption>215344729 · Whole robot, lift, claw or drivetrain, not the intake</figcaption></figure>
+  <figure><a href="photos/thumbs/PXL_20260812_215345496.jpg"><img src="photos/thumbs/PXL_20260812_215345496.jpg" loading="lazy" alt="Whole robot, lift, claw or drivetrain, not the intake"></a><figcaption>215345496 · Whole robot, lift, claw or drivetrain, not the intake</figcaption></figure>
+  <figure><a href="photos/thumbs/PXL_20260812_215348103.jpg"><img src="photos/thumbs/PXL_20260812_215348103.jpg" loading="lazy" alt="Whole robot, lift, claw or drivetrain, not the intake"></a><figcaption>215348103 · Whole robot, lift, claw or drivetrain, not the intake</figcaption></figure>
+  <figure><a href="photos/thumbs/PXL_20260812_215349724.jpg"><img src="photos/thumbs/PXL_20260812_215349724.jpg" loading="lazy" alt="Whole robot, lift, claw or drivetrain, not the intake"></a><figcaption>215349724 · Whole robot, lift, claw or drivetrain, not the intake</figcaption></figure>
+  <figure><a href="photos/thumbs/PXL_20260812_215834138.jpg"><img src="photos/thumbs/PXL_20260812_215834138.jpg" loading="lazy" alt="Whole robot, lift, claw or drivetrain, not the intake"></a><figcaption>215834138 · Whole robot, lift, claw or drivetrain, not the intake</figcaption></figure>
+  <figure><a href="photos/thumbs/PXL_20260812_215838831.jpg"><img src="photos/thumbs/PXL_20260812_215838831.jpg" loading="lazy" alt="Whole robot, lift, claw or drivetrain, not the intake"></a><figcaption>215838831 · Whole robot, lift, claw or drivetrain, not the intake</figcaption></figure>
+</div>
+
+<h2 id="questions">Open questions</h2>
+  <ol class="questions">
+    <li>Which motor drives the intake, and how many? Which cartridge? He only says "200 RPM" <span class="src"><a href="https://www.youtube.com/watch?v=ckjUo5vu9CU&amp;t=104s">(video 1:44)</a></span> <span class="src"><a href="https://www.youtube.com/watch?v=ckjUo5vu9CU&amp;t=218s">(video 3:38)</a></span>.</li>
+    <li>Where does the 400 RPM for the top roller come from? The 60T-to-36T pair alone gives about 333 RPM from 200.</li>
+    <li>Are the side gears really 60T and 36T? We estimated this from their size ratio (about 1.6 to 1.7) and a rough tooth count in photos, not from the parts.</li>
+    <li>What are the counter roller's sprocket sizes and real speed? He doesn't remember <span class="src"><a href="https://www.youtube.com/watch?v=ckjUo5vu9CU&amp;t=245s">(video 4:05)</a></span>.</li>
+    <li>Which omni wheel size did the rollers come from? Why is the far end of the counter roller shaft bare?</li>
+    <li>Flex wheel diameter and durometer. We estimate about 2 to 2.5 in. The photos can't show durometer.</li>
+    <li>Which of the 5 front wheels is the full flex wheel with cutouts? The photos don't make it clear.</li>
+    <li>Does the front frame pivot? Where is the pivot? Is there a rubber band or spring holding it down? We saw it lift in two photos but could not find the pivot or any band. No rubber band numbers are known.</li>
+    <li>Gap (compression) between the flex wheels and the counter roller, and between the top roller and the floor. Not given anywhere.</li>
+    <li>Chain size (regular or high strength) and sprocket tooth counts.</li>
+    <li>Foam type, size and thickness, and the exact pad positions.</li>
+    <li>Lengths and hole counts of the front C-channel, the braces and the shafts.</li>
+    <li>Funnel sheet thickness and cut shape.</li>
+    <li>These photos are from 2026-08-11. The video is from 2026-08-31. Small changes in between are possible.</li>
+  </ol>
+</main>
+<footer>Notes by team 18884G. Designs and photos © Joseph973. Not affiliated with Joseph973 or VEX Robotics.</footer>
+</body>
+</html>
